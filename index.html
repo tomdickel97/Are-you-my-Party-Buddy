@@ -1158,6 +1158,152 @@ button{font-family:inherit}
 .svSuno .sEx i{color:#8a6a4e}
 .svSuno .sSong{font-size:15px;line-height:1.45}
 .svSuno .sTip{font-size:14px;color:#5d4a52;margin-top:8px}
+/* Große Schieberei */
+.gs{position:absolute;inset:0 0 0 200px;display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:18px}
+.gsCv{position:relative;min-height:0}
+.gsCv canvas{position:absolute;inset:0;width:100%;height:100%}
+.gsSide{display:flex;flex-direction:column;gap:12px;min-height:0;padding:6px 0}
+.gsTop{background:rgba(29,18,32,.92);border:3px solid rgba(255,211,107,.8);border-radius:20px;padding:10px 16px;text-align:center;color:#fff}
+.gsTop h2{margin:0;font-size:30px;color:#ffd36b}
+.gsTop span{font-weight:600;font-size:18px;color:#f3e6d6}
+.gsCur{background:var(--t);color:var(--ink);border:4px solid var(--ink);border-left:16px solid var(--c);border-radius:20px;padding:12px 14px}
+.gsCur.idle{background:#fff8ec;border-left-width:4px;text-align:center;font-size:20px}
+.gsCurH{display:flex;align-items:center;gap:10px}
+.gsCurH .bust{width:54px;height:54px}
+.gsCurH small{display:block;font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:#6b5560}
+.gsCurH b{font-size:28px}
+.gsCur p{margin:8px 0;font-size:21px;font-weight:600}
+.gsBtns{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.gsBtns .btn{font-size:18px;padding:.4em .2em}
+.gsHint{display:block;margin-top:6px;font-size:13px;color:#6b5560;font-weight:600}
+.gsOrd{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.gsOrd span{font-weight:700;font-size:15px;padding:4px 12px;border-radius:999px;background:#fff8ec;color:var(--ink);border:3px solid var(--c)}
+.gsOrd span.now{background:var(--c);color:#fff}
+.gsOrd span.done{opacity:.45}
+.gsScores{display:flex;flex-direction:column;gap:6px}
+.gsRow{display:flex;align-items:center;gap:8px;background:var(--t);border:3px solid var(--ink);border-radius:14px;padding:4px 12px;color:var(--ink)}
+.gsRow.cur{box-shadow:0 0 0 4px var(--c)}
+.gsRow .n{font-weight:700;width:18px}
+.gsRow .bust{width:34px;height:34px}
+.gsRow b{flex:1;font-size:19px}
+.gsRow strong{font-size:26px}
+.gsLeg{margin-top:auto;display:grid;gap:4px;background:rgba(29,18,32,.85);border-radius:14px;padding:10px 12px;color:#f3e6d6;font-size:14px;font-weight:600}
+.gsLeg i{display:inline-flex;align-items:center;justify-content:center;min-width:26px;height:20px;border-radius:6px;font-style:normal;font-weight:700;font-size:12px;margin-right:6px;color:#fff}
+.gsLeg i.l{background:#323d63}.gsLeg i.b{background:#e8343f}.gsLeg i.r{background:#1e9c58}.gsLeg i.x{background:#14141a}
+/* Große Schieberei am Handy */
+.gscBtns{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0}
+.gscB{display:flex;flex-direction:column;align-items:center;gap:4px;font:inherit;font-size:34px;padding:18px 4px;border-radius:18px;border:4px solid var(--ink);background:linear-gradient(180deg,#ffd36b,#ff9b42);color:var(--ink);cursor:pointer}
+.gscB b{font-size:17px}
+.gscB.bomb{background:linear-gradient(180deg,#ff8a6a,#e8343f);color:#fff}
+.gscB:disabled{opacity:.45}
+.gscL{display:flex;justify-content:center;gap:8px;margin-top:10px}
+.gscL span{width:44px;height:40px;display:grid;place-items:center;border-radius:10px;background:#323d63;color:#fff;font-weight:700;font-size:22px;border:3px solid var(--ink)}
+.gscOrd{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:10px 0}
+.gscOrd span{font-weight:700;font-size:14px;padding:3px 10px;border-radius:999px;border:3px solid var(--c);color:var(--ink);background:#fff}
+.gscOrd span.now{background:var(--c);color:#fff}.gscOrd span.done{opacity:.45}
+/* Tier-Schieberei */
+.tsx{position:absolute;inset:-60px -20px 0;display:flex;flex-direction:column;gap:8px;padding:0 0 6px}
+.tsTop{display:flex;align-items:center;gap:16px;background:rgba(29,18,32,.92);border:3px solid rgba(255,211,107,.8);border-radius:18px;padding:6px 18px;color:#fff;align-self:center}
+.tsTop h2{margin:0;font-size:28px;color:#ffd36b}
+.tsTop span{font-weight:600;font-size:19px;color:#f3e6d6}
+.tsTop .tsTime{min-width:50px;color:#ffd36b}
+.tsGrid{flex:1;min-height:0;display:grid;gap:12px}
+.tsCol{display:flex;flex-direction:column;min-height:0;gap:6px}
+.tsHead{display:flex;align-items:center;gap:6px;background:var(--t);border:3px solid var(--ink);border-top:8px solid var(--c);border-radius:14px;padding:4px 10px;color:var(--ink)}
+.tsHead .bust{width:34px;height:34px}
+.tsHead b{flex:1;font-size:19px}
+.tsHead strong{font-size:30px}
+.tsHead.lead{box-shadow:0 0 0 4px #ffd36b}
+.tsCv{flex:1;min-height:0;display:flex;justify-content:center;align-items:flex-start}
+.tsInfo{display:flex;justify-content:space-between;align-items:center;background:rgba(29,18,32,.85);border-radius:12px;padding:4px 10px;color:#ffd36b;font-size:15px;min-height:32px}
+.tsInfo .tsLeft i{font-style:normal;color:rgba(255,255,255,.2)}
+.tsInfo .tsBagTv{font-size:22px;color:#fff}
+.tsInfo small{font-size:13px;color:#cbb}
+.tsShop{position:absolute;left:50%;top:52%;transform:translate(-50%,-50%);width:min(1300px,92%);z-index:5}
+.tsShop[hidden]{display:none}
+.tsShopIn{background:#fff8ec;border:5px solid var(--ink);border-radius:26px;padding:16px 20px;color:var(--ink);box-shadow:0 14px 40px rgba(0,0,0,.5)}
+.tsShopIn h3{margin:0 0 10px;text-align:center;font-size:28px;color:#c0303a}
+.tsShopRow{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.tsOffer{background:var(--t);border:3px solid var(--ink);border-top:8px solid var(--c);border-radius:16px;padding:8px;text-align:center}
+.tsOffer b{font-size:20px}
+.tsOpts{display:flex;justify-content:center;gap:6px;font-size:38px;margin:6px 0}
+.tsPicked{font-size:56px;line-height:1.1}
+.tsPicked small{display:block;font-size:17px;font-weight:700}
+.tsOffer small{font-size:14px;font-weight:600;color:#6b5560}
+.tsLegend{display:grid;grid-template-columns:repeat(4,1fr);gap:6px 14px;margin-top:12px;font-size:14px;font-weight:600;line-height:1.3}
+.tsLegend b{display:block;font-size:16px}
+/* Tier-Schieberei am Handy */
+.gscB.ani{background:linear-gradient(180deg,#8fe39b,#3fb45a)}
+.tscShop{display:grid;gap:10px;margin-top:8px}
+.tscCard{display:grid;grid-template-columns:64px 1fr;grid-template-rows:auto auto auto;column-gap:12px;text-align:left;font:inherit;background:#fff;border:4px solid var(--ink);border-radius:18px;padding:10px;cursor:pointer;color:var(--ink)}
+.tscCard .e{grid-row:1/4;width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font-size:38px;border:3px solid var(--ink)}
+.tscCard b{font-size:20px}
+.tscCard i{font-style:normal;font-weight:700;font-size:13px;color:#c0303a;text-transform:uppercase;letter-spacing:.05em}
+.tscCard small{font-size:15px;font-weight:600;line-height:1.3}
+.tscBull{width:100%;font:inherit;font-weight:700;font-size:26px;padding:16px;margin:6px 0 10px;border-radius:18px;border:4px solid var(--ink);background:linear-gradient(180deg,#ff8a6a,#c0303a);color:#fff;cursor:pointer;animation:bpGlow 1s infinite alternate}
+.tscH{margin:10px 0 6px;font-size:18px}.tscH small{font-size:13px;color:#6b5560}
+.tscBags{display:flex;flex-wrap:wrap;gap:8px}
+.tscBag{display:flex;flex-direction:column;align-items:center;font:inherit;background:#fff;border:3px solid var(--ink);border-radius:14px;padding:6px 10px;cursor:pointer;color:var(--ink)}
+.tscBag span{font-size:32px}.tscBag small{font-size:12px;font-weight:700}
+.tscBag.on{background:#8fe39b;box-shadow:0 0 0 3px #3fb45a}
+.tscBag{border-bottom:6px solid var(--rc,#ccc)}
+.tscCard{border-left:12px solid var(--rc)}
+.tscCard .e{background:#fff7e0}
+.tscCard i{color:var(--rc)!important}
+.tscCard.r3{background:linear-gradient(135deg,#fff8e0,#ffe7b0)}
+.tscCard.r2{background:linear-gradient(135deg,#fff,#f1e6ff)}
+.tscCard[disabled]{opacity:1}
+.tscNote{font-size:14px!important;margin-top:8px}
+.tscLuck{background:#fff;border:3px solid var(--ink);border-radius:16px;padding:8px 10px;margin-top:10px}
+.tscLuckBar{height:14px;border-radius:99px;background:#eee;border:2px solid var(--ink);overflow:hidden}
+.tscLuckBar i{display:block;height:100%;background:linear-gradient(90deg,#5fd06e,#2fa84a)}
+.tscLuck span{display:block;font-weight:700;margin:4px 0 2px}
+.tscOdds{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:13px;font-weight:700}
+.tscOdds em{font-style:normal;color:var(--rc)}
+.tscUps{display:flex;flex-wrap:wrap;gap:8px;font-size:28px}
+.tsUp{display:flex;flex-direction:column;gap:4px;background:rgba(29,18,32,.85);border-radius:12px;padding:6px 10px;color:#fff}
+.tsLuck{position:relative;height:20px;border-radius:99px;background:rgba(255,255,255,.12);overflow:hidden}
+.tsLuck i{position:absolute;left:0;top:0;bottom:0;background:linear-gradient(90deg,#5fd06e,#2fa84a);transition:width .4s}
+.tsLuck b{position:relative;z-index:2;display:block;text-align:center;font-size:14px;line-height:20px;color:#fff}
+.tsLuck.sm{margin-top:6px;background:#e9e0d6}.tsLuck.sm b{color:var(--ink)}
+.tsUps{display:flex;gap:6px;flex-wrap:wrap;min-height:30px;align-items:center}
+.tsUps span{font-size:22px;background:rgba(255,255,255,.1);border:2px solid var(--rc);border-radius:10px;padding:0 5px}
+.tsUps sub{font-size:12px;font-weight:700}
+.tsUps small{font-size:13px;color:#cbb}
+.tsMini{display:flex;align-items:center;gap:6px;background:#fff;border:3px solid var(--rc);border-radius:12px;padding:3px 8px;text-align:left}
+.tsMini span{font-size:26px}.tsMini b{flex:1;font-size:15px;line-height:1.1}.tsMini i{font-style:normal;font-size:11px;font-weight:700;color:var(--rc);text-transform:uppercase}
+.tsOpts{flex-direction:column;font-size:inherit}
+.tsPickedC{margin:6px 0}
+.tsUnder{display:block;font-style:normal;font-size:13px;font-weight:700;color:#c0303a}
+.tsRarLeg{display:flex;gap:10px;justify-content:center;align-items:center;margin-top:12px;flex-wrap:wrap}
+.tsRarLeg span{font-weight:700;font-size:15px;padding:2px 12px;border-radius:999px;background:var(--rc);color:#fff}
+.tsRarLeg small{font-size:14px;font-weight:600;color:#6b5560}
+.tsIco{display:inline-block;vertical-align:middle;flex:none}
+.tsDur{font-style:normal;font-weight:700;font-size:11px;letter-spacing:.06em;text-transform:uppercase;padding:2px 8px;border-radius:999px;border:2px solid var(--ink);white-space:nowrap}
+.tsDur.perm{background:#2fa84a;color:#fff}.tsDur.once{background:#fff;color:var(--ink)}.tsDur.r3{background:#ffd36b;color:var(--ink)}
+.tscCard .tsDur{grid-column:2;justify-self:start;margin:2px 0 1px}
+.tsMiniR{display:flex;flex-direction:column;align-items:flex-end;gap:2px}
+.tsMini .tsDur{font-size:9px;padding:0 5px;border-width:1.5px}
+.tscCard .e{grid-row:1/5}
+.tsLuck u,.tscLuckBar u{position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.55);z-index:1}
+.tscLuckBar{position:relative}.tscLuckBar u{background:var(--ink)}
+.tsInfo .tsBagTv{display:flex;gap:2px}
+.tsUps span{display:flex;align-items:center;padding:1px 4px}
+.tscCard .e{background:#fff7e0;display:grid;place-items:center}
+.tscBag span{display:grid;place-items:center;height:40px}
+.tscUps span{display:inline-flex;align-items:center}
+.tsMini span{display:grid;place-items:center}
+.tsCol{transition:opacity .3s,transform .3s}
+.tsGrid.hasFocus .tsCol:not(.focus){opacity:.45}
+.tsCol.focus{transform:translateY(-4px)}
+.tsCol.focus .tsCv canvas{filter:drop-shadow(0 0 18px var(--c)) drop-shadow(0 0 6px #fff)}
+.tsEv{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);display:flex;align-items:center;gap:16px;min-width:640px;max-width:92%;background:#1d1220;border:4px solid var(--ec);border-left:16px solid var(--tc);border-radius:22px;padding:12px 26px 12px 16px;color:#fff;z-index:6;box-shadow:0 10px 30px rgba(0,0,0,.55)}
+.tsEv[hidden]{display:none}
+.tsEv.in{animation:tsEvIn .35s cubic-bezier(.2,1.4,.4,1)}
+@keyframes tsEvIn{from{transform:translate(-50%,40px);opacity:0}to{transform:translate(-50%,0);opacity:1}}
+.tsEv .e{font-size:54px;line-height:1}
+.tsEv b{display:block;font-size:32px;color:var(--ec)}
+.tsEv small{display:block;font-size:19px;font-weight:600;color:#f3e6d6}
 .svActs{display:flex;align-items:center;justify-content:center;gap:16px;flex:none;padding-bottom:6px}
 .svActs .btn{font-size:24px;padding:.45em 1.1em}
 .svNow{color:#fff;font-size:21px;font-weight:600;min-width:300px;text-align:center}
@@ -2009,6 +2155,25 @@ const ROOM_PARAM = (new URLSearchParams(location.search).get('r') || '').toUpper
 
 /* ---------- Verbindung (Supabase Realtime Broadcast, Test-Fallback: BroadcastChannel) ---------- */
 const SB_READY = !/DEIN-/.test(SUPABASE_URL + SUPABASE_ANON_KEY);
+// Fehlersuche, wenn Supabase nicht verbindet: Server, Schlüssel oder Realtime-Einstellung?
+let NET_DIAG = '', NET_RAW = '', netDiagBusy = null;
+function netDiagnose() {
+  if (netDiagBusy) return netDiagBusy;
+  netDiagBusy = (async () => {
+    try {
+      const r = await fetch(SUPABASE_URL + '/auth/v1/health', { headers: { apikey: SUPABASE_ANON_KEY } });
+      if (r.status === 401 || r.status === 403) NET_DIAG = 'Der Supabase-Schlüssel wird abgelehnt. Im Dashboard unter Project Settings → API Keys den „Publishable key“ kopieren und oben in der Datei eintragen.';
+      else if (r.status === 540 || r.status === 503 || r.status === 404) NET_DIAG = 'Das Supabase-Projekt ist pausiert oder nicht erreichbar. Im Supabase-Dashboard das Projekt öffnen und „Restore project“ klicken, dann diese Seite neu laden.';
+      else if (r.ok) NET_DIAG = 'Supabase ist erreichbar, aber Realtime lässt die Verbindung nicht zu. Im Dashboard unter Realtime → Settings prüfen: „Enable Realtime service“ und „Allow public access to channels“ müssen eingeschaltet sein. Danach Seite neu laden.';
+      else NET_DIAG = 'Supabase antwortet mit Fehler ' + r.status + '. Im Dashboard prüfen, ob das Projekt läuft.';
+    } catch (e) {
+      NET_DIAG = 'Supabase-Server nicht erreichbar. Meist ist das Projekt pausiert (kostenlose Projekte pausieren nach einer Woche ohne Nutzung): Im Supabase-Dashboard „Restore project“ klicken. Sonst die Internetverbindung prüfen.';
+    }
+    if (NET_RAW) NET_DIAG += ' (Technisch: ' + NET_RAW + ')';
+    setTimeout(() => { netDiagBusy = null; }, 10000);
+  })();
+  return netDiagBusy;
+}
 function loadScript(src) { return new Promise((res, rej) => { const el = document.createElement('script'); el.src = src; el.onload = res; el.onerror = rej; document.head.appendChild(el); }); }
 async function connect(room, onMsg, onStatus) {
   if (SB_READY) {
@@ -2017,11 +2182,16 @@ async function connect(room, onMsg, onStatus) {
       const sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY, { realtime: { params: { eventsPerSecond: 30 } } });
       const ch = sb.channel('partybuddy-' + room, { config: { broadcast: { self: false, ack: false } } });
       ch.on('broadcast', { event: 'm' }, ({ payload }) => onMsg(payload));
-      ch.subscribe(st => onStatus(st === 'SUBSCRIBED' ? 'online' : /ERROR|TIMED_OUT|CLOSED/.test(st) ? 'error' : 'connecting'));
+      ch.subscribe((st, err) => {
+        const s2 = st === 'SUBSCRIBED' ? 'online' : /ERROR|TIMED_OUT|CLOSED/.test(st) ? 'error' : 'connecting';
+        if (s2 === 'error') { NET_RAW = st + (err && err.message ? ': ' + err.message : ''); netDiagnose().then(() => onStatus('error')); }
+        else NET_DIAG = '';
+        onStatus(s2);
+      });
       window.__pbSB = sb;
       onStatus('connecting');
       return { send: m => { try { ch.send({ type: 'broadcast', event: 'm', payload: m }); } catch (e) {} } };
-    } catch (e) { console.warn('Supabase nicht erreichbar, nutze lokalen Kanal:', e && e.message); window.__pbSB = null; var sbFail = true; }
+    } catch (e) { console.warn('Supabase nicht erreichbar, nutze lokalen Kanal:', e && e.message); window.__pbSB = null; var sbFail = true; NET_RAW = 'Supabase-Bibliothek konnte nicht geladen werden'; netDiagnose().then(() => onStatus('error')); }
   }
   let bc = null;
   try { bc = new BroadcastChannel('partybuddy-' + room); bc.onmessage = e => onMsg(e.data); } catch (e) {}
@@ -2202,7 +2372,7 @@ function renderQR(el) { if (!el || typeof qrcode !== 'function') return; const q
 function setNetNote() {
   const el = $('#netNote'); if (!el) return;
   const file = location.protocol === 'file:' ? ' Die Datei läuft lokal: Für echte Handys muss sie online liegen (z. B. Vercel).' : '';
-  el.textContent = ({ online:'Live verbunden.', connecting:'Verbinde mit Supabase …', error:'Keine Verbindung zu Supabase. URL und Schlüssel oben in der Datei prüfen.', local:'Supabase ist noch nicht eingetragen: Handys funktionieren nur als Test in weiteren Tabs dieses Browsers.', off:'' }[netStatus] || '') + file;
+  el.textContent = ({ online:'Live verbunden.', connecting:'Verbinde mit Supabase …', error:'Keine Verbindung zu Supabase. ' + (NET_DIAG || 'Fehler wird geprüft …'), local:'Supabase ist noch nicht eingetragen: Handys funktionieren nur als Test in weiteren Tabs dieses Browsers.', off:'' }[netStatus] || '') + file;
   el.classList.toggle('bad', netStatus === 'error' || netStatus === 'local' || !!file);
 }
 
@@ -2228,7 +2398,7 @@ const ICONS = {
 const GAMES = [
   { id:'sv', title:'Song-Contest', motto:'Kreativität', make: () => SongContest() },
   { id:'leber', title:'Hugos Leberschuss', motto:'Geschicklichkeit', make: () => Leberschuss() },
-  { id:'sp', title:'SCHIEBEREI', motto:'Glück', make: () => Schieberei() },
+  { id:'sp', title:'Hugos Schieberei', motto:'Glück', menu:'Hugos<br>Schieberei', make: () => TierSchieberei() },
   { id:'cocktail', title:'Hugos Cocktail-Bar', motto:'Organisation', menu:'Hugos<br>Cocktail-Bar', make: () => Cocktail() },
   { id:'mm', title:'MAZE MASTERS', motto:'Kommunikation', make: () => MazeMasters() },
   { id:'bp', title:'BIERPONG-ORAKEL', motto:'Strategie', make: () => BierpongBoerse() },
@@ -5993,12 +6163,13 @@ const SP_SHAPES = {
   bonus:   { shape:'circle', r:13, density:.0022, air:.13, fr:.08, rest:.05 },          // Bonusmünze (wie eine Münze)
   xxl:     { shape:'circle', r:21, density:.0060, air:.15, fr:.10, rest:.03 },          // groß und schwer
   bomb:    { shape:'circle', r:15, density:.0034, air:.12, fr:.12, rest:.08 },
+  present: { shape:'rect', w:21, h:21, density:.0058, air:.15, fr:.22, rest:.03 },   // Hugos Geschenk: kleiner als die Riesenmünze, aber schwer
 };
 
 function spMatter() { return typeof Matter !== 'undefined' ? Matter : null; }
 
 function SpMachine(opt) {
-  const M = spMatter(), G = SP_GEO, rnd = (opt && opt.rand) || Math.random;
+  const M = spMatter(), G = (opt && opt.geo) || SP_GEO, rnd = (opt && opt.rand) || Math.random;
   const engine = M.Engine.create({ positionIterations:10, velocityIterations:8 });
   engine.gravity.y = 0; engine.gravity.x = 0;
   const wallOpt = { isStatic:true, friction:.05, restitution:.05, label:'wall' };
@@ -6057,6 +6228,17 @@ function SpMachine(opt) {
     const inc = { kind, zone:zone == null ? 1 : zone, x, t0:m.t, land:m.t + G.FALL, meta:meta || {} };
     m.incoming.push(inc);
     return inc;
+  };
+  // Einwurf an einer bestimmten Stelle (x), landet sofort vor dem Schieber
+  m.placeAt = (kind, x, y, meta) => {
+    const r = radiusOf(kind), f = m.face();
+    const p = freeSpot(Math.min(G.W - r - 2, Math.max(r + 2, x)), y, r, f + r + 1, G.FRONT - r - 6);
+    const b = makeBody(kind, p[0], p[1]); M.Composite.add(engine.world, b);
+    const it = Object.assign({ id: ++m.uid, kind, body:b, born:m.t }, meta || {}); m.items.push(it); return it;
+  };
+  m.dropAt = (kind, x, meta) => {
+    const r = radiusOf(kind), inc = { kind, zone:1, x:Math.min(G.W - r - 2, Math.max(r + 2, x)), t0:m.t, land:m.t, meta:meta || {} };
+    m.incoming.push(inc); return inc;
   };
   function land(inc) {
     const r = radiusOf(inc.kind), f = m.face();
@@ -6143,6 +6325,8 @@ const spMix = (a, b, k) => { const A = spRGB(a), B = spRGB(b); return `rgb(${A.m
 const spRGBA = (h, al) => `rgba(${spRGB(h).join(',')},${al})`;
 const SP_SPR = {};
 // Metallische Münze in Teamfarbe mit goldenem Rand. kind: coin, bonus (Stern), xxl (groß, Prägung "XXL")
+// Münze im Automaten-Look, aber ohne Prägung
+function spPlainCoin(c, x, y, a, s, tc) { const sp = spCoinSprite('plain', tc); c.save(); c.translate(x, y); c.rotate(a || 0); c.scale(s, s); c.drawImage(sp.cv, -sp.r, -sp.r, sp.r * 2, sp.r * 2); c.restore(); }
 function spCoinSprite(kind, tc) {
   const col = tc || SP_GOLD, key = kind + col.c;
   if (SP_SPR[key]) return SP_SPR[key];
@@ -6279,7 +6463,8 @@ function spDrawItem(c, kind, x, y, a, s, alpha, tc) {
 
 // Ein Automat: Gehäuse und Spielfeld werden einmal vorgerendert, darüber laufen Gegenstände, Schieber und Effekte.
 // st (pro Bild): { round, shield, dbl } für Bomben-Countdown, Schild und Doppel-Credits
-function SpCabinet(canvas, tc) {
+function SpCabinet(canvas, tc, opt) {
+  opt = opt || {};
   const G = SP_GEO, V = SP_VIEW, c = canvas.getContext('2d');
   const fx = { fall:[], pops:[], rings:[], parts:[], banners:[], shockw:[], shieldHit:0, flash:0, shk:0 };
   const cab = { canvas, fx, glow:0 };
@@ -6384,6 +6569,7 @@ function SpCabinet(canvas, tc) {
       c.strokeStyle = `rgba(150,235,255,${(.55 + pu * .35).toFixed(2)})`; c.lineWidth = 2.5 + hit * 4; c.strokeRect(-1, -1, G.W + 2, G.FRONT + 2);
       if (hit > 0) { fx.shieldHit = Math.max(0, hit - dt * .8); }
     }
+    if (st.under) st.under(c, time);
     // Gegenstände: Schatten, dann Körper
     const items = m.view(), now = m.t;
     for (const it of items) { const S = SP_SHAPES[it.kind] || SP_SHAPES.coin; c.beginPath(); c.ellipse(it.x + 2.6, it.y + 3.2, (S.r || S.w / 2) * .98, (S.r || S.h / 2) * .88, 0, 0, Math.PI * 2); c.fillStyle = 'rgba(0,0,0,.32)'; c.fill(); }
@@ -6402,7 +6588,9 @@ function SpCabinet(canvas, tc) {
       let wx = 0, wy = 0;
       if (edge) { wx = Math.sin(time * 38 + it.id) * .9; wy = Math.cos(time * 31 + it.id) * .6; const pu = .5 + .5 * Math.sin(time * 9 + it.id); c.globalAlpha = .45 + pu * .4; c.drawImage(spGlow('#fff3a8'), it.x - R2 * 2.1, it.y - R2 * 2.1, R2 * 4.2, R2 * 4.2); c.globalAlpha = 1; }
       if (it.it.lucky) { const col = RAINBOW[Math.floor(time * 6 + it.id) % 6]; c.drawImage(spGlow(col), it.x - 30, it.y - 30, 60, 60); if (Math.random() < .08) fx.parts.push({ x:it.x + rnd(-10, 10), y:it.y + rnd(-10, 10), vx:0, vy:-20, life:0, max:.5, size:1.6, col, add:true }); }
-      spDrawItem(c, it.it.lucky ? 'lucky' : it.kind, it.x + wx, it.y + wy, it.a, s, null, tc);
+      if (opt.item && opt.item(c, it.x + wx, it.y + wy, it.a, s, it.it, it.kind, time)) {}
+      else if (opt.plain && it.kind === 'coin') spPlainCoin(c, it.x + wx, it.y + wy, it.a, s, tc);
+      else spDrawItem(c, it.it.lucky ? 'lucky' : it.kind, it.x + wx, it.y + wy, it.a, s, null, tc);
       if (it.kind === 'xxl' || it.kind === 'bonus') {   // wandernder Glanz
         const R = SP_SHAPES[it.kind].r, ph = ((time * .55 + it.id * .37) % 1.6) - .3;
         if (ph > 0 && ph < 1) { c.save(); c.beginPath(); c.arc(it.x, it.y, R - 1, 0, Math.PI * 2); c.clip(); const gx = it.x - R + ph * R * 2; const gg = c.createLinearGradient(gx - 6, it.y - R, gx + 6, it.y + R); gg.addColorStop(0, 'rgba(255,255,255,0)'); gg.addColorStop(.5, 'rgba(255,255,255,.65)'); gg.addColorStop(1, 'rgba(255,255,255,0)'); c.fillStyle = gg; c.fillRect(it.x - R, it.y - R, R * 2, R * 2); c.restore(); }
@@ -6451,6 +6639,8 @@ function SpCabinet(canvas, tc) {
       const gy = y0 + (y1 - y0) * e, h = Math.sin(p * Math.PI) * 22 + (1 - p) * 4;
       c.beginPath(); c.ellipse(inc.x + 2 + h * .25, gy + 3, r * .9, r * .75, 0, 0, Math.PI * 2); c.fillStyle = `rgba(0,0,0,${(.12 + .22 * p).toFixed(2)})`; c.fill();
       if (inc.kind === 'bomb') spDrawBomb(c, inc.x, gy - h, null, time, inc.meta && inc.meta.fromC, p * 6);
+      else if (opt.item && inc.meta && opt.item(c, inc.x, gy - h, p * 7, 1 + h / 50, inc.meta, inc.kind, time)) {}
+      else if (opt.plain && inc.kind === 'coin') spPlainCoin(c, inc.x, gy - h, p * 7, 1 + h / 50, tc);
       else spDrawItem(c, inc.kind, inc.x, gy - h, p * 7 * (inc.kind === 'coin' ? 1 : .3), 1 + h / 50, null, tc);
     }
     // Lichterkette an der Gewinnkante und Schriftzug
@@ -6498,8 +6688,9 @@ function SpCabinet(canvas, tc) {
       const p = o.t / .7;
       if (o.kind === 'bomb') { spDrawBomb(c, o.x + (o.where === 'front' ? 0 : (o.x < G.W / 2 ? -1 : 1) * p * 24), o.y + p * 26, null, time, o.it.fromC, o.a + p * 3); continue; }
       c.save(); c.globalAlpha = 1 - p;
-      if (o.where === 'front') { c.translate(o.x, o.y + p * 34); c.scale(1 - p * .4, (1 - p * .4) * Math.max(.15, Math.cos(p * Math.PI * 1.5) * .5 + .5)); spDrawItem(c, o.kind, 0, 0, o.a + p, 1, null, tc); }
-      else spDrawItem(c, o.kind, o.x + (o.x < G.W / 2 ? -1 : 1) * p * 24, o.y + p * 8, o.a + p * 2, 1 - p * .6, null, tc);
+      const dr = (x, y, a, sc) => { if (opt.item && opt.item(c, x, y, a, sc, o.it, o.kind, time)) return; if (opt.plain && o.kind === 'coin') spPlainCoin(c, x, y, a, sc, tc); else spDrawItem(c, o.kind, x, y, a, sc, null, tc); };
+      if (o.where === 'front') { c.translate(o.x, o.y + p * 34); c.scale(1 - p * .4, (1 - p * .4) * Math.max(.15, Math.cos(p * Math.PI * 1.5) * .5 + .5)); dr(0, 0, (o.a || 0) + p, 1); }
+      else dr(o.x + (o.x < G.W / 2 ? -1 : 1) * p * 24, o.y + p * 8, (o.a || 0) + p * 2, 1 - p * .6);
       c.restore();
     }
     // Partikel (Funken leuchten additiv, Rauch normal)
@@ -6563,6 +6754,7 @@ function SpCabinet(canvas, tc) {
         c.restore();
       }
     }
+    if (st.over) st.over(c, time);
     // schwebende Zahlen
     fx.pops = fx.pops.filter(o => (o.t += dt) < 1.3);
     for (const o of fx.pops) {
@@ -7731,6 +7923,935 @@ function MmRay(canvas) {
 
 
 /* =================================================================
+   SPIEL: DIE GROSSE SCHIEBEREI
+   Ein gemeinsamer Automat. Oben ein Stiftfeld (Pachinko): Die Münze fällt zufällig durch die Stifte
+   und kann dabei Ziele treffen. Unten der Schieber. Punkte gibt es nur für EIGENE Münzen, die vorne fallen.
+   Die Teams sind reihum dran (pro Runde neue, ausgeloste Reihenfolge), pro Zug 3 Münzen.
+   Ziele im Stiftfeld:
+   – H, U, G, O: färben sich in der Teamfarbe. Ist das Wort voll, bekommt JEDES Team pro eigenem Buchstaben 1 Münze.
+   – Bumper: +1 eigene Münze.
+   – Münzregen: 3 eigene Münzen fallen auf den Schieber.
+   – Bombe: Das Team wirft sofort eine Bombe ein, die 3 Runden später explodiert und alle Münzen im Umkreis vernichtet.
+   ================================================================= */
+const GS_GEO = { W:320, STROKE:46, LF:106, PH:28, PERIOD:2.4, R:13, SIDE_END:96, FALL:0 };
+GS_GEO.FRONT = GS_GEO.STROKE + GS_GEO.LF;
+const GS = {
+  rounds:18, perTurn:1, FH:300, cr:9, pinR:3.6, grav:1150,
+  letters:[{ ch:'H', x:44, y:150 }, { ch:'U', x:122, y:150 }, { ch:'G', x:198, y:150 }, { ch:'O', x:276, y:150 }], LW:40, LH:26,
+  bumpers:[{ x:160, y:94, r:17 }, { x:86, y:214, r:15 }, { x:234, y:214, r:15 }],
+  rains:[{ x:56, y:268, w:32, h:22 }, { x:264, y:268, w:32, h:22 }], bombs:[{ x:160, y:112, w:18, h:18 }],
+  drops:[64, 160, 256], neutralStart:16, teamStart:3, neutralPerRound:2, neutralEvery:3, jackpotPer:1, rainN:3, fuseRounds:3, boomR:70,
+};
+const GS_SILVER = { c:'#d9dde4', d:'#848c99' };
+const GS_ZN = ['Links', 'Mitte', 'Rechts'];
+// schlichte Münze komplett in Teamfarbe (ohne Zahl)
+function gsCoin(c, x, y, r, tc) {
+  c.beginPath(); c.arc(x, y, r, 0, Math.PI * 2); c.fillStyle = tc.d || tc.c; c.fill(); c.lineWidth = 1.4; c.strokeStyle = SP_INK; c.stroke();
+  c.beginPath(); c.arc(x, y, r * .78, 0, Math.PI * 2); c.fillStyle = tc.c; c.fill();
+  c.beginPath(); c.arc(x - r * .28, y - r * .3, r * .28, 0, Math.PI * 2); c.fillStyle = 'rgba(255,255,255,.35)'; c.fill();
+}
+GS.pins = (() => {
+  const M = 17, P = [], near = (x, y) => GS.letters.some(L => Math.abs(x - L.x) < GS.LW / 2 + M && Math.abs(y - L.y) < GS.LH / 2 + M)
+    || GS.bumpers.some(b => Math.hypot(x - b.x, y - b.y) < b.r + M + 2)
+    || [...GS.rains, ...GS.bombs].some(R => Math.abs(x - R.x) < R.w / 2 + M && Math.abs(y - R.y) < R.h / 2 + M);
+  for (let row = 0, y = 44; y < 292; row++, y += 24) {
+    for (let x = row % 2 ? 48 : 32; x < 300; x += 32) if (!near(x, y)) P.push({ x, y });
+  }
+  return P;
+})();
+
+// ---------- Handy ----------
+function gsCtlHTML(G, t) {
+  if (t < 0 || !G.teams || !G.teams.includes(t)) return `<section class="card pcard"><h2 class="ph2">Die große Schieberei</h2><p class="psub">Wähl zuerst dein Team.</p></section>`;
+  const tc = TEAMC[t], pts = (G.pts && G.pts[t]) || 0;
+  const head = `<div class="bpcHead" style="--c:${tc.c}"><span>Team ${tc.name}</span><b>${pts} Pkt</b></div>`;
+  const letters = `<div class="gscL">${GS.letters.map((L, i) => { const o = G.letters ? G.letters[i] : null; return `<span style="${o != null ? `background:${TEAMC[o].c};color:#fff` : ''}">${L.ch}</span>`; }).join('')}</div>`;
+  if (G.phase === 'final') {
+    const rk = (G.teams || []).slice().sort((a, b) => (G.pts[b] || 0) - (G.pts[a] || 0));
+    return head + `<section class="card pcard"><h2 class="ph2">Endstand</h2>${rk.map((x, i) => `<p class="${x === t ? 'bpcGood' : ''}">${i + 1}. Team ${TEAMC[x].name}: <b>${G.pts[x] || 0}</b></p>`).join('')}</section>`;
+  }
+  if (G.phase !== 'play') return head + `<section class="card pcard"><h2 class="ph2">Gleich geht's los</h2><p class="psub">Schaut auf den Fernseher.</p></section>`;
+  const cur = G.cur, mine = cur === t;
+  if (!mine) {
+    const ord = (G.order || []).map((x, i) => `<span class="${x === cur ? 'now' : i < G.oi ? 'done' : ''}" style="--c:${TEAMC[x].c}">${TEAMC[x].name}</span>`).join('');
+    return head + `<section class="card pcard"><p class="psub">Runde ${G.round} von ${G.rounds}</p><h2 class="ph2">${cur != null ? `Team ${TEAMC[cur].name} wirft` : 'Gleich geht es weiter'}</h2>
+      <div class="gscOrd">${ord}</div><p class="psub">Schaut auf den Fernseher und drückt euren Münzen die Daumen!</p>${letters}</section>`;
+  }
+  const dis = G.busy ? ' disabled' : '';
+  if (G.bombReady) return head + `<section class="card pcard gscPlay"><h2 class="ph2">💣 Bombe einwerfen!</h2><p class="psub">Wo soll sie rein? Sie explodiert in ${GS.fuseRounds} Runden und sprengt alle Münzen drumherum weg, egal von welchem Team.</p>
+    <div class="gscBtns">${[0, 1, 2].map(z => `<button class="gscB bomb" data-gs="bomb" data-z="${z}"${dis}>${['⬅️', '⬇️', '➡️'][z]}<b>${GS_ZN[z]}</b></button>`).join('')}</div></section>`;
+  return head + `<section class="card pcard gscPlay"><h2 class="ph2">Ihr seid dran!</h2><p class="psub">${G.busy ? 'Münze fällt …' : 'Wo soll eure Münze rein?'}</p>
+    <div class="gscBtns">${[0, 1, 2].map(z => `<button class="gscB" data-gs="throw" data-z="${z}"${dis}>${['⬅️', '⬇️', '➡️'][z]}<b>${GS_ZN[z]}</b></button>`).join('')}</div>${letters}</section>`;
+}
+
+// ---------- Fernseher ----------
+function GrosseSchieberei() {
+  const g = { id:'gsp', phase:'intro', teams:[], pts:{}, order:[], oi:0, round:0, cur:null, left:0, bombReady:false, letters:[null, null, null, null], turnNo:0,
+    falling:[], fx:[], floats:[], flashT:{}, sky:[], drops2:[], party:0, raf:0, lastT:0, acc:0, m:null, cv:null, time:0, keyH:null, turnDone:null, shake:0 };
+  const nT = () => g.teams.length;
+  const busy = () => g.falling.length > 0;
+  g.pub = () => ({ id:'gsp', phase:g.phase, teams:g.teams, pts:g.pts, order:g.order, oi:g.oi, round:g.round, rounds:GS.rounds, cur:g.cur, left:g.left, bombReady:g.bombReady, busy:busy(), letters:g.letters });
+  g.stop = () => { g.alive = false; cancelAnimationFrame(g.raf); if (g.keyH) document.removeEventListener('keydown', g.keyH); };
+  const tcOf = team => team != null && team >= 0 ? TEAMC[team] : GS_SILVER;
+  const rnd = Math.random;
+
+  g.run = async () => {
+    g.teams = realTeams(); g.teams.forEach(t => { g.pts[t] = 0; });
+    await introCard(g, [
+      'Ein großer Münzschieber für alle. Ihr seid <b>abwechselnd</b> dran, jedes Team wirft <b>eine Münze</b>: links, Mitte oder rechts. Jede Runde wird die Reihenfolge neu ausgelost.',
+      'Die Münze fällt zufällig durch die Stifte. <b>Punkte gibt es nur für eure eigenen Münzen</b>, die vorne herunterfallen. Eure Riesenmünze zählt 5.',
+      '<b>H-U-G-O</b> treffen färbt den Buchstaben in eurer Farbe. Ist HUGO voll, bekommt jedes Team pro eigenem Buchstaben 1 Münze.',
+      'Der <b>obere Bumper</b> gibt +1 Münze. <b>Münzregen</b> und <b>Bombe</b> zählen nur, wenn sie gerade <b>leuchten</b>. Die Bombe werft ihr sofort ein. Sie gehört niemandem, explodiert 3 Runden später und sprengt <b>alle</b> Münzen drumherum weg, auch eure.'],
+      'Die große Schieberei! Ein Automat, fünf Teams, und am Ende räumt einer ab. Hoffentlich nicht ihr, hehe!');
+    setup();
+    g.phase = 'play'; render(); loop(); window._gs = g;
+    g.keyH = e => { if (/INPUT|TEXTAREA/.test((e.target || {}).tagName || '')) return; const z = { '1':0, '2':1, '3':2, ArrowLeft:0, ArrowDown:1, ArrowRight:2 }[e.key]; if (z != null && g.cur != null) tvThrow(z); };
+    document.addEventListener('keydown', g.keyH);
+    for (g.round = 1; g.round <= GS.rounds; g.round++) {
+      g.order = shuffle(g.teams); g.oi = 0; g.cur = null; renderPanel(); sync();
+      if (g.round === 1 || g.round % 3 === 1 || g.round === GS.rounds) big(`RUNDE ${g.round}`, g.round === GS.rounds ? 'Letzte Runde!' : `von ${GS.rounds}`, 1300); Snd.whoosh();
+      if (g.round === GS.rounds) hugo('Letzte Runde! Jetzt zählt jede Münze!', 4000);
+      await wait(g.round === 1 ? 1400 : 600);
+      for (g.oi = 0; g.oi < g.order.length; g.oi++) {
+        await turn(g.order[g.oi]);
+      }
+      g.cur = null; g.oi = g.order.length; renderPanel(); sync();
+      if (g.round < GS.rounds && g.round % GS.neutralEvery === 0) {
+        hugo(pick(['Hugo legt Silber nach!', 'Ein bisschen Silber für die Stimmung!', 'Nachschub von Hugo!']), 2400);
+        for (let i = 0; i < GS.neutralPerRound; i++) { skyDrop(-1, i * 180); }
+        await wait(1300);
+      }
+    }
+    g.cur = null; renderPanel(); sync();
+    hugo('Der Schieber läuft noch ein paar Sekunden aus …', 4000);
+    await wait(5000);
+    g.phase = 'final'; sync();
+    cancelAnimationFrame(g.raf);
+    const top = Math.max(1, ...g.teams.map(t => g.pts[t]));
+    finishGame(g, [0, 1, 2, 3, 4].map(t => g.teams.includes(t) ? g.pts[t] : -1e9), {
+      disp: [0, 1, 2, 3, 4].map(t => g.teams.includes(t) ? `${g.pts[t]} Pkt` : '–'),
+      bar: [0, 1, 2, 3, 4].map(t => g.teams.includes(t) ? Math.round(Math.max(0, g.pts[t]) / top * 100) : 0) });
+  };
+  const wait = ms => new Promise(res => setTimeout(res, ms)).then(() => { if (!g.alive) throw STOP; });
+
+  async function turn(t) {
+    g.cur = t; g.left = GS.perTurn; g.bombReady = false; g.turnNo++;
+    g.armed = { bomb0: rnd() < .12, rain0: rnd() < .5, rain1: rnd() < .5 };
+    // Bomben, deren Zeit abgelaufen ist, explodieren jetzt
+    for (const it of g.m.items.filter(it => it.kind === 'bomb' && it.at <= g.turnNo)) explode(it);
+    renderPanel(); sync();
+    Snd.pling();
+    await new Promise(res => { g.turnDone = res; });
+    if (!g.alive) throw STOP;
+    await wait(700);
+  }
+  function checkTurnEnd() {
+    if (g.turnDone && g.left <= 0 && !g.bombReady && !busy()) { const f = g.turnDone; g.turnDone = null; f(); }
+  }
+  function tvThrow(z) { if (g.cur == null) return; if (g.bombReady) doThrow(g.cur, z, true); else doThrow(g.cur, z, false); }
+  function doThrow(t, z, bomb) {
+    if (g.phase !== 'play' || t !== g.cur || busy()) return;
+    if (bomb) { if (!g.bombReady) return; g.bombReady = false; }
+    else { if (g.left <= 0 || g.bombReady) return; g.left--; }
+    const x = GS.drops[z] + (rnd() - .5) * 26;
+    g.falling.push({ x, y:-6, vx:(rnd() - .5) * 40, vy:30, kind:bomb ? 'bomb' : 'coin', team:t, hit:{}, age:0, a:0 });
+    Snd.whoosh(); renderPanel(); sync();
+  }
+  g.onAct = (pid, t, a) => {
+    if (!a || a.gs == null) return;
+    if (a.gs === 'throw') doThrow(t, +a.z, false);
+    else if (a.gs === 'bomb') doThrow(t, +a.z, true);
+  };
+
+  // ---------- Automat aufbauen ----------
+  function setup() {
+    g.m = SpMachine({ geo:GS_GEO });
+    g.m.setup(GS.neutralStart, []);
+    g.m.items.forEach(it => { it.team = -1; });
+    g.teams.forEach(t => {
+      for (let k = 0; k < GS.teamStart; k++) g.m.add('coin', Math.floor(rnd() * 3), 'mid', { team:t });
+      g.m.add('xxl', Math.floor(rnd() * 3), 'mid', { team:t });
+    });
+    for (let i = 0; i < 80; i++) g.m.step(1 / 60, false);
+  }
+
+  // ---------- Stiftfeld ----------
+  function onHit(f, kind, i) {
+    const t = f.team, tc = TEAMC[t];
+    if (kind === 'letter') {
+      g.flashT['L' + i] = g.time;
+      if (g.letters[i] === t) return;
+      g.letters[i] = t; Snd.combo(2 + i); float(GS.letters[i].x, GS.letters[i].y - 20, GS.letters[i].ch + '!', tc.c, 'plinko');
+      renderPanel(); sync();
+      if (g.letters.every(x => x != null)) jackpot();
+    } else if (kind === 'bump') {
+      g.flashT['B' + i] = g.time; Snd.coin();
+      float(GS.bumpers[i].x, GS.bumpers[i].y - 24, '+1', tc.c, 'plinko');
+      skyDrop(t, 0);
+    } else if (kind === 'rain') {
+      g.flashT['R' + i] = g.time; Snd.lucky();
+      big('MÜNZREGEN!', `Team ${tc.name}: +${GS.rainN} Münzen`, 2000);
+      for (let k = 0; k < GS.rainN; k++) skyDrop(t, 250 * k, true); g.party = g.time + 1.6;
+    } else if (kind === 'bomb') {
+      g.flashT['X' + i] = g.time; Snd.fanfare();
+      if (!g.bombReady && g.cur === t) { g.bombReady = true; big('💣 BOMBE!', `Team ${tc.name} wirft sie sofort ein`, 2400); renderPanel(); sync(); }
+    }
+  }
+  function jackpot() {
+    const cnt = {}; g.letters.forEach(t => { cnt[t] = (cnt[t] || 0) + 1; });
+    const parts = Object.keys(cnt).map(Number).sort((a, b) => cnt[b] - cnt[a]);
+    big('H-U-G-O!', parts.map(t => `${TEAMC[t].name} +${cnt[t] * GS.jackpotPer}`).join(' · '), 3200);
+    Snd.fanfare(); confetti(80); hugo('Mein Name! Jeder Buchstabe bringt seinem Team eine Münze!', 3500);
+    let k = 0;
+    parts.forEach(t => { for (let i = 0; i < cnt[t] * GS.jackpotPer; i++) skyDrop(t, 500 + 260 * k++, true); }); g.party = g.time + 2.5;
+    g.flashT.J = g.time;
+    setTimeout(() => { g.letters = [null, null, null, null]; renderPanel(); sync(); }, 1600);
+  }
+  function stepPlinko(dt) {
+    const cr = GS.cr, W = GS_GEO.W;
+    for (const f of g.falling) {
+      f.age += dt; f.vy += GS.grav * dt;
+      if (f.ghost > 0) { f.ghost -= dt; f.x += f.vx * dt; f.y += f.vy * dt; if (f.x < cr) f.x = cr; if (f.x > W - cr) f.x = W - cr; continue; }   // kurz durch Hindernisse rutschen, wenn sie feststeckt
+      f.vx *= .998; f.x += f.vx * dt; f.y += f.vy * dt; f.a += f.vx * dt * .05;
+      if (f.x < cr) { f.x = cr; f.vx = Math.abs(f.vx) * .5; } if (f.x > W - cr) { f.x = W - cr; f.vx = -Math.abs(f.vx) * .5; }
+      const bounce = (nx, ny, e, kick) => { const vn = f.vx * nx + f.vy * ny; if (vn < 0) { f.vx -= (1 + e) * vn * nx; f.vy -= (1 + e) * vn * ny; } if (kick) { f.vx += nx * kick; f.vy += ny * kick; } f.vx += (rnd() - .5) * 26; };
+      for (const p of GS.pins) {
+        const dx = f.x - p.x, dy = f.y - p.y, R = cr + GS.pinR; if (dx * dx + dy * dy >= R * R) continue;
+        const d = Math.sqrt(dx * dx + dy * dy) || .01, nx = dx / d, ny = dy / d; f.x = p.x + nx * R; f.y = p.y + ny * R; bounce(nx, ny, .32); if (ny < -.8) f.vx += (f.x < 40 ? 1 : f.x > 280 ? -1 : nx < 0 ? -1 : 1) * (45 + rnd() * 45);
+      }
+      GS.bumpers.forEach((b, i) => {
+        const dx = f.x - b.x, dy = f.y - b.y, R = cr + b.r; if (dx * dx + dy * dy >= R * R) return;
+        const d = Math.sqrt(dx * dx + dy * dy) || .01, nx = dx / d, ny = dy / d; f.x = b.x + nx * R; f.y = b.y + ny * R; bounce(nx, ny, .55, 50);
+        if (f.kind === 'coin' && !f.hit['B' + i]) { f.hit['B' + i] = 1; if (i === 0) onHit(f, 'bump', i); else { g.flashT['B' + i] = g.time; Snd.tick(); } }   // nur der obere Bumper gibt eine Münze
+      });
+      const rects = GS.letters.map((L, i) => ({ x:L.x, y:L.y, w:GS.LW, h:GS.LH, k:'letter', i })).concat(GS.rains.map((R, i) => ({ ...R, k:'rain', i })), GS.bombs.map((B, i) => ({ ...B, k:'bomb', i })));
+      for (const r of rects) {
+        const qx = Math.max(r.x - r.w / 2, Math.min(f.x, r.x + r.w / 2)), qy = Math.max(r.y - r.h / 2, Math.min(f.y, r.y + r.h / 2));
+        const dx = f.x - qx, dy = f.y - qy; if (dx * dx + dy * dy >= cr * cr) continue;
+        let d = Math.sqrt(dx * dx + dy * dy), nx, ny;
+        if (d < .01) { nx = 0; ny = -1; d = 0; } else { nx = dx / d; ny = dy / d; }
+        f.x = qx + nx * cr; f.y = qy + ny * cr; bounce(nx, ny, .25); if (ny < -.8) f.vx += (f.x < r.x ? -1 : 1) * (60 + rnd() * 40);
+        if (f.kind === 'coin' && !f.hit[r.k + r.i] && (r.k === 'letter' || (g.armed && g.armed[r.k + r.i]))) { f.hit[r.k + r.i] = 1; onHit(f, r.k, r.i); }
+      }
+      const sp = Math.hypot(f.vx, f.vy); if (sp > 560) { f.vx *= 560 / sp; f.vy *= 560 / sp; }
+      if (sp < 45) { f.slow = (f.slow || 0) + dt; if (f.slow > .22) { f.ghost = .22; f.vx = (rnd() < .5 ? -1 : 1) * (30 + rnd() * 40); f.vy = 170; f.slow = 0; } } else f.slow = 0;   // nie hängen bleiben
+      if (f.y > (f.maxY || -99) + 3) { f.maxY = f.y; f.stall = 0; } else if ((f.stall = (f.stall || 0) + dt) > 1) { f.ghost = .3; f.vy = 200; f.vx = (rnd() - .5) * 60; f.stall = 0; f.maxY = f.y; }
+      if (f.age > 4.5) f.y = GS.FH + 50;       // falls etwas hängen bleibt
+    }
+    const out = g.falling.filter(f => f.y > GS.FH + cr);
+    if (out.length) {
+      g.falling = g.falling.filter(f => f.y <= GS.FH + cr);
+      for (const f of out) {
+        if (f.kind === 'bomb') { g.m.dropAt('bomb', f.x, { team:f.team, at:g.turnNo + GS.fuseRounds * nT() }); Snd.pop(); }
+        else g.m.dropAt('coin', f.x, { team:f.team });
+      }
+      renderPanel(); sync(); checkTurnEnd();
+    }
+  }
+  function explode(b) {
+    const bx = b.body.position.x, by = b.body.position.y, R = GS.boomR;
+    const gone = g.m.items.filter(it => it !== b && it.kind !== 'bomb' && Math.hypot(it.body.position.x - bx, it.body.position.y - by) < R);
+    gone.forEach(it => g.m.remove(it)); g.m.remove(b);
+    for (let i = 0; i < 46; i++) { const a = rnd() * Math.PI * 2, s = 40 + rnd() * 160; g.fx.push({ x:bx, y:by, vx:Math.cos(a) * s, vy:Math.sin(a) * s, t:0, life:.6 + rnd() * .5, c:pick(['#ffb02e', '#ff5d2e', '#ffe36a', '#5a5a66']) }); }
+    g.boom = { x:bx, y:by, t:g.time }; g.shake = .5; g.party = g.time + 1.5;
+    Snd.boom(); big('💥 BUMM!', `${gone.length} ${gone.length === 1 ? 'Münze' : 'Münzen'} weggesprengt`, 2600);
+  }
+  // Münze fällt sichtbar von oben auf das Feld (Münzregen, Bumper, HUGO, Silber)
+  function skyDrop(team, delay, big2) {
+    setTimeout(() => {
+      if (!g.alive) return;
+      const f = g.m.face(), x = 24 + rnd() * (GS_GEO.W - 48), y = f + 30 + rnd() * (GS_GEO.FRONT - f - 50);
+      g.sky.push({ x, y, team, t:g.time, big:!!big2 });
+    }, delay || 0);
+  }
+  function float(x, y, txt, col, area) { g.floats.push({ x, y, txt, col, t:g.time, area }); }
+
+  // ---------- Hauptschleife ----------
+  function loop() {
+    g.lastT = performance.now();
+    const fr = now => {
+      if (!g.alive) return;
+      const dt = Math.min(.05, (now - g.lastT) / 1000); g.lastT = now; g.time += dt; g.acc += dt;
+      for (let k = 0; k < 4; k++) stepPlinko(dt / 4);
+      for (const s2 of g.sky) if (!s2.done && g.time - s2.t > .55) { s2.done = true; g.m.placeAt('coin', s2.x, s2.y, { team:s2.team }); Snd.coin();
+        for (let i = 0; i < 10; i++) { const a = rnd() * Math.PI * 2; g.fx.push({ x:s2.x, y:s2.y, vx:Math.cos(a) * 70, vy:Math.sin(a) * 70, t:0, life:.35, c:s2.team >= 0 ? TEAMC[s2.team].c : '#dfe3ea' }); } }
+      g.sky = g.sky.filter(s2 => !s2.done);
+      while (g.acc >= 1 / 60) {
+        g.acc -= 1 / 60;
+        const outs = g.m.step(1 / 60, true);
+        for (const o of outs) {
+          const it = o.it;
+          if (o.where === 'front') {
+            if (it.kind === 'bomb') { float(o.x, GS_GEO.FRONT, 'Bombe raus!', '#fff', 'push'); continue; }
+            if (it.team != null && it.team >= 0) {
+              const v = it.kind === 'xxl' ? 5 : 1; g.pts[it.team] += v; g.drops2.push({ x:o.x, team:it.team, t:g.time, r:it.kind === 'xxl' ? 22 : 13 });
+              float(o.x, GS_GEO.FRONT, '+' + v, TEAMC[it.team].c, 'push');
+              if (v > 1) { big(`RIESENMÜNZE!`, `Team ${TEAMC[it.team].name} +5`, 1800); Snd.lucky(); g.party = g.time + 1.8; } else Snd.coin();
+              renderScores(); sync();
+            }
+          }
+        }
+      }
+      draw(); checkTurnEnd();
+      g.raf = requestAnimationFrame(fr);
+    };
+    g.raf = requestAnimationFrame(fr);
+  }
+
+  // ---------- Zeichnen ----------
+  const PY = GS.FH + 34 + GS_GEO.PH;           // y-Versatz des Schiebers in Weltkoordinaten
+  const WW = GS_GEO.W + 40, WH = PY + GS_GEO.FRONT + 46;
+  function draw() {
+    const cv = g.cv; if (!cv || !cv.isConnected) return;
+    const dpr = Math.min(2, window.devicePixelRatio || 1), bw = cv.clientWidth, bh = cv.clientHeight;
+    if (cv.width !== Math.round(bw * dpr) || cv.height !== Math.round(bh * dpr)) { cv.width = Math.round(bw * dpr); cv.height = Math.round(bh * dpr); }
+    const c = cv.getContext('2d'), s = Math.min(bw / WW, bh / WH) * dpr;
+    c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, cv.width, cv.height);
+    const sh = g.shake > 0 ? (g.shake -= 1 / 60, (rnd() - .5) * 10 * g.shake) : 0;
+    c.setTransform(s, 0, 0, s, (cv.width - WW * s) / 2 + 20 * s + sh, (cv.height - WH * s) / 2 + 6 * s);
+    const W = GS_GEO.W, F = GS_GEO.FRONT, ink = '#2a1b2d', T = g.time;
+    // Gehäuse
+    c.beginPath(); c.roundRect(-16, -10, W + 32, WH - 4, 18); c.fillStyle = '#3a1f2c'; c.fill(); c.lineWidth = 4; c.strokeStyle = '#ffd36b'; c.stroke();
+    // Lauflichter am Gehäuse, bei Ereignissen wild bunt
+    { const P2 = [], n = 46, wild = g.time < g.party; for (let i = 0; i < n; i++) { const u = i / n, per = 2 * (W + 32) + 2 * (WH - 4), d = u * per;
+        let x, y; if (d < W + 32) { x = -16 + d; y = -10; } else if (d < W + 32 + WH - 4) { x = W + 16; y = -10 + d - (W + 32); } else if (d < 2 * (W + 32) + WH - 4) { x = W + 16 - (d - (W + 32) - (WH - 4)); y = WH - 14; } else { x = -16; y = WH - 14 - (d - 2 * (W + 32) - (WH - 4)); }
+        const on = wild ? (Math.floor(T * 14) + i) % 3 === 0 : (Math.floor(T * 4) + i) % 6 === 0;
+        c.beginPath(); c.arc(x, y, 3.2, 0, Math.PI * 2); c.fillStyle = on ? (wild ? ['#ff5d5d', '#ffd36b', '#6fe08a', '#6fb4ff'][i % 4] : '#fff6c8') : 'rgba(255,211,107,.35)'; c.fill(); } }
+    // Stiftfeld
+    c.beginPath(); c.roundRect(0, 0, W, GS.FH, 10); c.fillStyle = '#1c2748'; c.fill(); c.lineWidth = 2.5; c.strokeStyle = ink; c.stroke();
+    // Einwurf-Schächte
+    GS.drops.forEach((x, z) => {
+      const on = g.cur != null && !busy();
+      c.beginPath(); c.roundRect(x - 22, 2, 44, 14, 5); c.fillStyle = on ? (g.bombReady ? '#ff5d2e' : TEAMC[g.cur].c) : '#3a4570'; c.fill();
+      c.fillStyle = '#fff'; c.font = '700 9px Fredoka, sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(GS_ZN[z].toUpperCase(), x, 9.5);
+    });
+    c.fillStyle = '#e8c66a'; for (const p of GS.pins) { c.beginPath(); c.arc(p.x, p.y, GS.pinR, 0, Math.PI * 2); c.fill(); }
+    // Buchstaben
+    GS.letters.forEach((L, i) => {
+      const o = g.letters[i], fl = Math.max(0, 1 - (T - (g.flashT['L' + i] || -9)) * 2.5);
+      c.save(); c.translate(L.x, L.y); c.scale(1 + fl * .18, 1 + fl * .18);
+      c.beginPath(); c.roundRect(-GS.LW / 2, -GS.LH / 2, GS.LW, GS.LH, 7); c.fillStyle = o != null ? TEAMC[o].c : '#323d63'; c.fill(); c.lineWidth = 2.4; c.strokeStyle = fl > 0 ? '#fff' : ink; c.stroke();
+      c.fillStyle = '#fff'; c.font = '700 18px Fredoka, sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(L.ch, 0, 1.5);
+      c.restore();
+    });
+    // Bumper
+    GS.bumpers.forEach((b, i) => {
+      const fl = Math.max(0, 1 - (T - (g.flashT['B' + i] || -9)) * 4);
+      c.beginPath(); c.arc(b.x, b.y, b.r + fl * 4, 0, Math.PI * 2); c.fillStyle = fl > 0 ? '#fff3a0' : '#e8343f'; c.fill(); c.lineWidth = 2.4; c.strokeStyle = ink; c.stroke();
+      c.beginPath(); c.arc(b.x, b.y, b.r * .55, 0, Math.PI * 2); c.fillStyle = '#fff'; c.fill(); c.lineWidth = 1.6; c.stroke();
+      c.fillStyle = '#e8343f'; c.font = '700 9px Fredoka, sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(i === 0 ? '+1' : '★', b.x, b.y + .5);
+    });
+    // Münzregen und Bomben-Ziele
+    const box = (R, fill, label, key, on) => {
+      const fl = Math.max(0, 1 - (T - (g.flashT[key] || -9)) * 2.5), pu = on ? .5 + .5 * Math.sin(T * 6) : 0;
+      if (on) { c.beginPath(); c.roundRect(R.x - R.w / 2 - 4, R.y - R.h / 2 - 4, R.w + 8, R.h + 8, 10); c.fillStyle = `rgba(255,220,110,${(.25 + pu * .35).toFixed(2)})`; c.fill(); }
+      c.beginPath(); c.roundRect(R.x - R.w / 2, R.y - R.h / 2, R.w, R.h, 7); c.fillStyle = fl > 0 ? '#fff3a0' : on ? fill : '#3a3f55'; c.fill(); c.lineWidth = 2.4; c.strokeStyle = ink; c.stroke();
+      c.globalAlpha = on || fl > 0 ? 1 : .45; c.fillStyle = fl > 0 ? ink : '#fff'; c.font = '700 9.5px Fredoka, sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(label, R.x, R.y + .5); c.globalAlpha = 1;
+    };
+    const A = g.armed || {};
+    GS.rains.forEach((R, i) => box(R, '#1e9c58', 'REGEN', 'R' + i, !!A['rain' + i]));
+    GS.bombs.forEach((B, i) => box(B, '#14141a', '💣', 'X' + i, !!A['bomb' + i]));
+    // fallende Münzen
+    for (const f of g.falling) {
+      if (f.kind === 'bomb') { c.save(); c.translate(f.x, f.y); c.scale(.7, .7); spDrawBomb(c, 0, 0, null, T, null, f.a); c.restore(); }
+      else gsCoin(c, f.x, f.y, GS.cr, TEAMC[f.team]);
+    }
+    // Schieber-Bereich
+    c.save(); c.translate(0, PY);
+    c.beginPath(); c.rect(0, -GS_GEO.PH - 6, W, F + GS_GEO.PH + 6); c.fillStyle = '#245c47'; c.fill();
+    c.fillStyle = 'rgba(255,255,255,.05)'; for (let y = -GS_GEO.PH; y < F; y += 16) c.fillRect(0, y, W, 1.2);
+    // Seitenwände bis SIDE_END
+    c.fillStyle = '#5b3a46'; c.fillRect(-12, -GS_GEO.PH - 6, 12, GS_GEO.SIDE_END + GS_GEO.PH + 6); c.fillRect(W, -GS_GEO.PH - 6, 12, GS_GEO.SIDE_END + GS_GEO.PH + 6);
+    // Schieber
+    const face = g.m.face();
+    c.beginPath(); c.roundRect(2, -GS_GEO.PH - 4, W - 4, face + GS_GEO.PH + 4, 6); c.fillStyle = '#9aa3b2'; c.fill(); c.lineWidth = 2.4; c.strokeStyle = ink; c.stroke();
+    c.fillStyle = '#c3cad6'; c.fillRect(6, face - 8, W - 12, 5);
+    // Gegenstände
+    for (const it of g.m.items) {
+      const p = it.body.position;
+      if (it.kind === 'bomb') { const n = Math.max(0, Math.ceil((it.at - g.turnNo) / nT())); spDrawBomb(c, p.x, p.y, n <= 1 ? (Math.sin(T * 8) > 0 ? 1 : 0) : n, T, null, it.body.angle); }
+      else if (it.kind === 'coin') gsCoin(c, p.x, p.y, SP_SHAPES.coin.r, tcOf(it.team));
+      else spDrawItem(c, it.kind, p.x, p.y, it.body.angle, 1, null, tcOf(it.team));
+      if (it.kind !== 'bomb' && p.y > F - 22 && it.team >= 0) { c.beginPath(); c.arc(p.x, p.y, (it.kind === 'xxl' ? 22 : 13) + 3, 0, Math.PI * 2); c.lineWidth = 2.5; c.strokeStyle = `rgba(255,255,255,${(.45 + .45 * Math.sin(T * 10)).toFixed(2)})`; c.stroke(); }   // wackelt an der Kante
+    }
+    // Münzen, die gerade vom Himmel fallen
+    for (const s2 of g.sky) { const k = Math.min(1, (T - s2.t) / .55), yy = s2.y - (1 - k) * (1 - k) * 260, sc = 1 + (1 - k) * (s2.big ? 1.1 : .7);
+      c.beginPath(); c.ellipse(s2.x, s2.y + 2, 13 * k, 7 * k, 0, 0, Math.PI * 2); c.fillStyle = 'rgba(0,0,0,.25)'; c.fill();
+      gsCoin(c, s2.x, yy, 13 * sc, tcOf(s2.team)); }
+    // Münzen, die vorne über die Kante fallen
+    for (const d of g.drops2) { const k = (T - d.t) / .6; if (k > 1) continue; c.globalAlpha = 1 - k; gsCoin(c, d.x, F + 6 + k * k * 60, d.r * (1 - k * .3), TEAMC[d.team]); c.globalAlpha = 1; }
+    g.drops2 = g.drops2.filter(d => T - d.t < .6);
+    // Gewinnkante
+    c.fillStyle = '#ffd36b'; c.fillRect(-12, F, W + 24, 5);
+    c.fillStyle = '#ffd36b'; c.font = '700 11px Fredoka, sans-serif'; c.textAlign = 'center'; c.textBaseline = 'top'; c.fillText('GEWINNKANTE · eigene Münzen = Punkte', W / 2, F + 12);
+    // Explosion
+    if (g.boom && T - g.boom.t < .5) { const k = (T - g.boom.t) / .5; c.beginPath(); c.arc(g.boom.x, g.boom.y, GS.boomR * (0.4 + k * .8), 0, Math.PI * 2); c.fillStyle = `rgba(255,190,80,${(.7 * (1 - k)).toFixed(2)})`; c.fill(); }
+    for (const p of g.fx) { p.t += 1 / 60; p.x += p.vx / 60; p.y += p.vy / 60; p.vx *= .96; p.vy *= .96; c.globalAlpha = Math.max(0, 1 - p.t / p.life); c.fillStyle = p.c; c.beginPath(); c.arc(p.x, p.y, 3, 0, Math.PI * 2); c.fill(); }
+    c.globalAlpha = 1; g.fx = g.fx.filter(p => p.t < p.life);
+    c.restore();
+    // schwebende Texte
+    for (const fl of g.floats) {
+      const k = (T - fl.t) / 1.3; if (k > 1) continue;
+      const y0 = fl.area === 'push' ? PY + fl.y : fl.y;
+      c.globalAlpha = 1 - k; c.font = '700 16px Fredoka, sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle';
+      c.lineWidth = 4; c.strokeStyle = ink; c.strokeText(fl.txt, fl.x, y0 - k * 28); c.fillStyle = fl.col; c.fillText(fl.txt, fl.x, y0 - k * 28);
+    }
+    c.globalAlpha = 1; g.floats = g.floats.filter(fl => T - fl.t < 1.3);
+  }
+
+  // ---------- Seitenleiste ----------
+  function render() {
+    $('#screen').innerHTML = `<section class="gs"><div class="gsCv"><canvas id="gsCv"></canvas></div><div class="gsSide" id="gsSide"></div></section>`;
+    g.cv = $('#gsCv'); renderPanel();
+  }
+  function renderScores() {
+    const el = document.getElementById('gsScores'); if (!el) return;
+    const rk = g.teams.slice().sort((a, b) => g.pts[b] - g.pts[a]);
+    el.innerHTML = rk.map((t, i) => `<div class="gsRow${t === g.cur ? ' cur' : ''}" style="--c:${TEAMC[t].c};--t:${TEAMC[t].t}"><span class="n">${i + 1}</span>${tchars(t).map(ch => bust(ch, TEAMC[t])).join('')}<b>${TEAMC[t].name}</b><strong>${g.pts[t]}</strong></div>`).join('');
+  }
+  function renderPanel() {
+    const el = document.getElementById('gsSide'); if (!el) return;
+    const t = g.cur, tc = t != null ? TEAMC[t] : null;
+    const curH = t == null ? `<div class="gsCur idle"><b>${g.round ? 'Gleich geht es weiter …' : 'Los geht’s!'}</b></div>`
+      : `<div class="gsCur" style="--c:${tc.c};--t:${tc.t}"><div class="gsCurH">${tchars(t).map(ch => bust(ch, tc)).join('')}<div><small>Jetzt dran</small><b>Team ${tc.name}</b></div></div>
+        <p>${g.bombReady ? '💣 <b>Bombe einwerfen!</b>' : g.left > 0 ? 'Wirft eine Münze' : busy() ? 'Münze fällt …' : 'Geworfen'}</p>
+        <div class="gsBtns">${[0, 1, 2].map(z => `<button class="btn sec sm" data-gsz="${z}"${busy() || (g.left <= 0 && !g.bombReady) ? ' disabled' : ''}>${GS_ZN[z]}</button>`).join('')}</div><small class="gsHint">Am Handy werfen, oder hier klicken (Tasten 1, 2, 3)</small></div>`;
+    el.innerHTML = `<div class="gsTop"><h2>Die große Schieberei</h2><span>Runde ${Math.max(1, Math.min(g.round, GS.rounds))} / ${GS.rounds}</span></div>
+      ${curH}
+      <div class="gsOrd">${g.order.map((x, i) => `<span class="${x === t ? 'now' : i < g.oi ? 'done' : ''}" style="--c:${TEAMC[x].c}">${TEAMC[x].name}</span>`).join('')}</div>
+      <div class="gsScores" id="gsScores"></div>
+      <div class="gsLeg"><span><i class="l">H</i> färbt sich, volles HUGO = 1 Münze pro Buchstabe</span><span><i class="b">+1</i> oberer Bumper: 1 Münze</span><span><i class="r">€</i> Münzregen: 3 Münzen (nur wenn es leuchtet)</span><span><i class="x">💣</i> Bombe (nur wenn sie leuchtet): sprengt nach 3 Runden alles drumherum weg</span></div>`;
+    el.querySelectorAll('[data-gsz]').forEach(b => b.addEventListener('click', () => tvThrow(+b.dataset.gsz)));
+    renderScores();
+  }
+  return g;
+}
+
+/* =================================================================
+   SPIEL: HUGOS SCHIEBEREI (Upgrade-Version)
+   Jedes Team hat seinen eigenen Münzschieber. Alle werfen gleichzeitig am Handy (links, Mitte, rechts), 5 Münzen pro Runde.
+   Punkte = eigene Münzen, die vorne herunterfallen.
+   8 Runden, dazwischen 7 Mal "1 aus 3": Spezialmünzen (einmalig) oder Automaten-Upgrades (dauerhaft).
+   Seltenheit: gewöhnlich, selten, episch, legendär. Glück (gefallene Münzen) verbessert die Chancen,
+   wer etwas Episches oder Legendäres nimmt, fängt beim Glück wieder bei null an. Letzter Platz bekommt immer mindestens "selten".
+   ================================================================= */
+// Gezeichnete Icons für die Karten der Schieberei (64×64, Tinte + flache Farben, passend zum Look der Show)
+const TS_ICO_SRC = (() => {
+  const K = '#2a1b2d', sw = 'stroke="#2a1b2d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"';
+  const coin = (x, y, r, f, d) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${f || '#ffd23f'}" ${sw}/><circle cx="${x}" cy="${y}" r="${r * .58}" fill="none" stroke="${d || '#c98a12'}" stroke-width="${Math.max(1.5, r * .16)}"/><path d="M${x - r * .45} ${y - r * .35}a${r * .6} ${r * .6} 0 0 1 ${r * .5}-${r * .3}" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="${Math.max(1.4, r * .16)}" stroke-linecap="round"/>`;
+  const cloud = f => `<path d="M14 37A9.5 9.5 0 0 1 16.5 18.5A13 13 0 0 1 41 14.5A10.5 10.5 0 0 1 52.5 37Z" fill="${f}" ${sw}/><path d="M20 22a8 8 0 0 1 8-5" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-opacity=".9"/>`;
+  const spark = (x, y, s) => `<path d="M${x} ${y - s}L${x + s * .28} ${y - s * .28}L${x + s} ${y}L${x + s * .28} ${y + s * .28}L${x} ${y + s}L${x - s * .28} ${y + s * .28}L${x - s} ${y}L${x - s * .28} ${y - s * .28}Z" fill="#fff6c2" stroke="${K}" stroke-width="2" stroke-linejoin="round"/>`;
+  return {
+    rain: cloud('#e6f2ff') + coin(19, 48, 6.5) + coin(33, 56, 6.5) + coin(47, 47, 6.5),
+    gold: coin(28, 37, 19) + `<path d="M28 27l3 6.2 6.8 1-4.9 4.7 1.2 6.7-6.1-3.2-6.1 3.2 1.2-6.7-4.9-4.7 6.8-1z" fill="#fff3b0" stroke="#c98a12" stroke-width="2" stroke-linejoin="round"/>` + spark(50, 14, 8) + spark(53, 34, 5),
+    fire: `<path d="M33 5C36 17 52 22 51 40A19 19 0 0 1 13 40C13 31 18 25 23 21C23 28 26 32 30 33C26 22 29 13 33 5Z" fill="#ff6a2b" ${sw}/><path d="M32 31C36 37 42 40 42 47A10 10 0 0 1 22 47C22 41 27 37 32 31Z" fill="#ffd23f" stroke="#e0501a" stroke-width="2.5" stroke-linejoin="round"/><path d="M19 37a10 10 0 0 0 2 8" stroke="#ffd9b8" stroke-width="3" fill="none" stroke-linecap="round"/>`,
+    wall: `<rect x="9" y="14" width="46" height="38" rx="4" fill="#d9643a" ${sw}/><path d="M9 26.7H55M9 39.3H55M23 14V26.7M41 14V26.7M15 26.7V39.3M32 26.7V39.3M49 26.7V39.3M23 39.3V52M41 39.3V52" stroke="#7a2d1a" stroke-width="2.4"/><path d="M13 18h7" stroke="#ffb08a" stroke-width="2.6" stroke-linecap="round"/><rect x="5" y="10" width="54" height="7" rx="3" fill="#b8c5d2" ${sw}/>`,
+    xxl: `<circle cx="32" cy="34" r="25" fill="#ffd23f" ${sw}/><circle cx="32" cy="34" r="18" fill="#ffe36a" stroke="#c98a12" stroke-width="3"/><path d="M27 22h12M27 22l-1.5 11c2-1.5 4-2 6-2 4.5 0 7.5 3 7.5 7s-3.2 7-8 7c-3.2 0-5.6-1.3-7-3.3" fill="none" stroke="#a86a00" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 25a19 19 0 0 1 9-8" stroke="#fff" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-opacity=".8"/>`,
+    zins: `<ellipse cx="31" cy="40" rx="21" ry="15" fill="#f7a8c4" ${sw}/><circle cx="46" cy="27" r="7" fill="#f7a8c4" ${sw}/><path d="M18 52v6M40 52v6" ${sw}/><ellipse cx="52.5" cy="40" rx="4.5" ry="5.5" fill="#f48fb1" ${sw}/><circle cx="51.3" cy="39" r="1" fill="${K}"/><circle cx="53.8" cy="41" r="1" fill="${K}"/><circle cx="41" cy="36" r="2" fill="${K}"/><path d="M10 38c-4 0-5-5-2-6" fill="none" ${sw}/><rect x="24" y="23.5" width="12" height="3.5" rx="1.7" fill="${K}"/>` + coin(30, 12, 8),
+    throw6: coin(28, 36, 20) + `<circle cx="47" cy="17" r="12" fill="#5fd06e" ${sw}/><path d="M47 11v12M41 17h12" stroke="#fff" stroke-width="4" stroke-linecap="round"/>`,
+    hole: `<ellipse cx="32" cy="42" rx="25" ry="13" fill="#ffd23f" ${sw}/><ellipse cx="32" cy="42" rx="18" ry="8.5" fill="#1d1220" stroke="#a86a00" stroke-width="2.5"/>` + `<g transform="rotate(-18 34 26)">${coin(34, 26, 9.5)}</g><path d="M14 17l3 3M20 10l1 4M50 15l-3 3" stroke="#ffd23f" stroke-width="3" stroke-linecap="round"/>`,
+    tor: `<path d="M10 58V30A22 22 0 0 1 54 30V58H44V31A12 12 0 0 0 20 31V58Z" fill="#ffd23f" ${sw}/><path d="M14 30a18 18 0 0 1 8-13" stroke="#fff3b0" stroke-width="3" fill="none" stroke-linecap="round"/><rect x="6" y="54" width="52" height="6" rx="3" fill="#c98a12" ${sw}/>` + coin(32, 44, 9.5),
+    affe: `<circle cx="13" cy="31" r="8" fill="#a8743f" ${sw}/><circle cx="51" cy="31" r="8" fill="#a8743f" ${sw}/><circle cx="13" cy="31" r="4" fill="#f1c99a"/><circle cx="51" cy="31" r="4" fill="#f1c99a"/><circle cx="32" cy="32" r="21" fill="#a8743f" ${sw}/><path d="M32 21c-5-4-13-3-14 4-4 2-6 7-5 12 1 9 9 15 19 15s18-6 19-15c1-5-1-10-5-12-1-7-9-8-14-4z" fill="#f1c99a" stroke="${K}" stroke-width="2.5" stroke-linejoin="round"/><circle cx="25" cy="31" r="3" fill="${K}"/><circle cx="39" cy="31" r="3" fill="${K}"/><circle cx="26" cy="30" r="1" fill="#fff"/><circle cx="40" cy="30" r="1" fill="#fff"/><path d="M29 38h.1M35 38h.1" stroke="${K}" stroke-width="2.6" stroke-linecap="round"/><path d="M25 43c4 4 10 4 14 0" fill="none" stroke="${K}" stroke-width="2.6" stroke-linecap="round"/><path d="M27 12c3-4 8-4 10 0" fill="none" stroke="${K}" stroke-width="2.4" stroke-linecap="round"/>`,
+    goldrain: cloud('#ffe58a') + coin(17, 47, 6) + coin(30, 56, 6) + coin(43, 48, 6) + coin(54, 58, 4.5) + spark(55, 9, 6),
+    edge: `<path d="M8 22l12 11 12-19 12 19 12-11-5 30H13Z" fill="#ffd23f" ${sw}/><rect x="12" y="50" width="40" height="8" rx="3" fill="#f6b41a" ${sw}/><circle cx="32" cy="38" r="5" fill="#e8343f" stroke="${K}" stroke-width="2.4"/><circle cx="20" cy="41" r="3.2" fill="#3f8cff" stroke="${K}" stroke-width="2"/><circle cx="44" cy="41" r="3.2" fill="#3f8cff" stroke="${K}" stroke-width="2"/><circle cx="8" cy="22" r="3.4" fill="#fff3b0" ${sw}/><circle cx="32" cy="13" r="3.4" fill="#fff3b0" ${sw}/><circle cx="56" cy="22" r="3.4" fill="#fff3b0" ${sw}/><path d="M17 29l3 4" stroke="#fff3b0" stroke-width="3" stroke-linecap="round"/>`,
+    hugo: `<path d="M6 44c3 8 9 10 16 10h30c5 0 8-3 8-7" fill="none" stroke="#c98a12" stroke-width="4" stroke-linecap="round"/><path d="M15 48v6M43 48v6" stroke="#c98a12" stroke-width="4"/><path d="M8 26c0-4 3-6 6-6h4c2 0 3 2 3 4v8h26c4 0 7 3 7 7v3c0 4-3 7-7 7H17c-5 0-9-4-9-9Z" fill="#e8343f" ${sw}/><path d="M12 30v8c0 3 2 5 5 5h30" fill="none" stroke="#ffd23f" stroke-width="2.6" stroke-linecap="round"/><rect x="25" y="14" width="18" height="18" rx="2.5" fill="#3fb45a" ${sw}/><path d="M34 14v18M25 23h18" stroke="#ffd23f" stroke-width="3.4"/><path d="M34 14c-3-6-9-5-7-1 1 2 5 2 7 1 2 1 6 1 7-1 2-4-4-5-7 1z" fill="#ffd23f" stroke="${K}" stroke-width="2" stroke-linejoin="round"/>` + spark(53, 12, 7) + spark(13, 10, 4),
+    luck: (() => { const leaf = a => `<path transform="rotate(${a} 32 30)" d="M32 30C26 22 20 16 22.5 10.5 25 5 31 7 32 11 33 7 39 5 41.5 10.5 44 16 38 22 32 30Z" fill="#4cc25e" ${sw}/>`; return leaf(0) + leaf(90) + leaf(180) + leaf(270) + `<path d="M32 30c4 10 4 18 9 26" fill="none" stroke="${K}" stroke-width="3.4" stroke-linecap="round"/><path d="M32 30c4 10 4 18 9 26" fill="none" stroke="#3a9a4a" stroke-width="1.6" stroke-linecap="round"/><circle cx="32" cy="30" r="3" fill="#2f8f3f"/>`; })(),
+  };
+})();
+const tsIco = (id, size) => `<svg class="tsIco" viewBox="0 0 64 64" width="${size || 40}" height="${size || 40}" aria-hidden="true">${TS_ICO_SRC[id] || ''}</svg>`;
+// gleiche Icons als Bild fürs Canvas (Spezialmünzen auf dem Brett)
+const TS_ICO_IMG = {};
+Object.keys(TS_ICO_SRC).forEach(id => { const im = new Image(); im.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="128" height="128">${TS_ICO_SRC[id]}</svg>`); TS_ICO_IMG[id] = im; });
+
+window.__sp = () => ({ SpMachine, SP_GEO, SP_SHAPES, M:spMatter() });   // für Simulationen
+const TS = { rounds:8, throws:5, startCoins:24, cool:.6, settle:5, shopSecs:35, roundSecs:40, luckMax:30, edgeRounds:3 };
+window.__TS = TS;   // für Tests
+const TS_RAR = [
+  { n:'Gewöhnlich', c:'#8e98a8' },
+  { n:'Selten',     c:'#3f8cff' },
+  { n:'Episch',     c:'#a35bff' },
+  { n:'Legendär',   c:'#ff9f1a' },
+];
+// Glücksstufen (Chancen in % für gewöhnlich, selten, episch, legendär)
+const TS_STEPS = [
+  { from:0,  odds:[70, 30, 0, 0] },
+  { from:8,  odds:[55, 33, 12, 0] },
+  { from:16, odds:[40, 35, 20, 5] },
+  { from:24, odds:[25, 35, 27, 13] },
+];
+const TS_CARDS = {
+  rain:    { r:0, t:'coin', n:'Münzregen',     col:'#7cc4ff', txt:'4 Münzen regnen verteilt auf euer Brett. Kostet nur einen Wurf.' },
+  gold:    { r:0, t:'coin', n:'Goldstaub',     col:'#ffd23f', txt:'2 Münzen auf eurem Brett werden zu Gold. Gold zählt 3 Punkte.' },
+  xxl:     { r:0, t:'coin', n:'Riesenmünze',   col:'#ffd23f', txt:'Groß und schwer, schiebt eine ganze Reihe vor sich her. Fällt sie, gibt es 5 Punkte.' },
+  wall:    { r:0, t:'up',   n:'Seitenbande',   max:2, txt:'Eine Seite wird dicht: Dort fällt nichts mehr verloren. Zweimal gezogen: beide Seiten.' },
+  zins:    { r:1, t:'up',   n:'Sparschwein',   max:2, txt:'Zu Beginn jeder Runde fällt eine Gratis-Münze in euren Automaten. Zweimal gezogen: zwei.' },
+  throw6:  { r:1, t:'up',   n:'6. Wurf',        max:1, txt:'Ab sofort werft ihr 6 statt 5 Münzen pro Runde.' },
+  fire:    { r:1, t:'coin', n:'Feuermünze',    col:'#ff6a2b', txt:'Glüht nach dem Landen. Beim nächsten Wurf explodiert sie und fegt alles davor über die Kante. Tipp: Hebt sie euch für die letzte Runde auf!' },
+  hole:    { r:2, t:'up',   n:'Glücksloch',    max:1, txt:'Ein Loch mitten im Brett. Jede Münze, die hineinfällt, gibt 2 Punkte.' },
+  tor:     { r:2, t:'up',   n:'Goldtor',       max:1, txt:'Das mittlere Drittel der Kante wird golden: Was dort fällt, zählt doppelt. Ab jetzt lohnt es sich, in die Mitte zu werfen.' },
+  affe:    { r:2, t:'up',   n:'Affe',          max:1, txt:'Zu Beginn jeder Runde springt euer Affe zu jedem anderen Team und schmeißt dort die vorderste Münze vom Brett.' },
+  goldrain:{ r:3, t:'coin', n:'Goldregen',     col:'#ffd23f', txt:'6 Goldmünzen prasseln verteilt auf euer Brett. Jede zählt 3 Punkte.' },
+  hugo:    { r:3, t:'coin', n:'Hugos Schlitten', col:'#e8343f', txt:'Hugo fliegt mit dem Schlitten über euren Automaten und wirft 3 Geschenke ab. Jedes Geschenk zählt 4 Punkte, wenn es vorne fällt.' },
+  edge:    { r:3, t:'up',   n:'Goldene Kante', max:1, txt:'3 Runden lang gibt jede Münze, die vorne fällt, +1 Punkt extra.' },
+};
+const TS_IDS = Object.keys(TS_CARDS);
+const TS_ZN = ['Links', 'Mitte', 'Rechts'];
+const TS_HOLE = { x:SP_GEO.W / 2, y:SP_GEO.STROKE + (SP_GEO.FRONT - SP_GEO.STROKE) * .52, r:15, catchR:9.5 };
+const tsStep = luck => { let i = 0; TS_STEPS.forEach((st, j) => { if (luck >= st.from) i = j; }); return i; };
+const tsOdds = luck => TS_STEPS[tsStep(luck)].odds;
+const tsDur = id => id === 'edge' ? { k:'r3', n:'3 Runden' } : TS_CARDS[id].t === 'up' ? { k:'perm', n:'Dauerhaft' } : { k:'once', n:'Einmalig' };
+const tsDurHTML = id => { const d = tsDur(id); return `<em class="tsDur ${d.k}">${d.n}</em>`; };
+
+// Spezialmünze auf dem Brett: Goldrand, farbige Fläche, Symbol
+function tsSpecial(c, x, y, r, id, time, hot) {
+  const C = TS_CARDS[id];
+  if (hot) { const pu = .5 + .5 * Math.sin(time * 9); c.globalAlpha = .5 + pu * .5; c.drawImage(spGlow(C.col), x - r * 2.6, y - r * 2.6, r * 5.2, r * 5.2); c.globalAlpha = 1; }
+  const rim = c.createLinearGradient(x - r, y - r, x + r, y + r);
+  rim.addColorStop(0, '#fff7c9'); rim.addColorStop(.35, '#f6c93b'); rim.addColorStop(.7, '#9c6a08'); rim.addColorStop(1, '#fff1b0');
+  c.beginPath(); c.arc(x, y, r, 0, Math.PI * 2); c.fillStyle = rim; c.fill(); c.lineWidth = 1.2; c.strokeStyle = SP_INK; c.stroke();
+  const fr = r * .8, fg = c.createRadialGradient(x - fr * .35, y - fr * .4, fr * .1, x, y, fr);
+  fg.addColorStop(0, spMix(C.col, '#ffffff', .55)); fg.addColorStop(.6, C.col); fg.addColorStop(1, spMix(C.col, '#000000', .35));
+  c.beginPath(); c.arc(x, y, fr, 0, Math.PI * 2); c.fillStyle = fg; c.fill();
+  const im = TS_ICO_IMG[id]; if (im && im.complete) c.drawImage(im, x - r * .72, y - r * .72, r * 1.44, r * 1.44);
+}
+
+// ---------- Handy ----------
+function tsCardHTML(id, attrs) {
+  const C = TS_CARDS[id], R = TS_RAR[C.r];
+  return `<button class="tscCard r${C.r}" style="--rc:${R.c}" ${attrs || ''}><span class="e">${tsIco(id, 46)}</span><i>${R.n}</i>${tsDurHTML(id)}<b>${C.n}</b><small>${C.txt}</small></button>`;
+}
+function tsCtlHTML(G, t) {
+  if (t < 0 || !G.teams || !G.teams.includes(t)) return `<section class="card pcard"><h2 class="ph2">Hugos Schieberei</h2><p class="psub">Wähl zuerst dein Team.</p></section>`;
+  const tc = TEAMC[t], T = (G.T && G.T[t]) || {};
+  const head = `<div class="bpcHead" style="--c:${tc.c}"><span>Team ${tc.name}</span><b>${T.pts || 0} Pkt</b></div>`;
+  if (G.phase === 'final') {
+    const rk = G.teams.slice().sort((a, b) => (G.T[b].pts || 0) - (G.T[a].pts || 0));
+    return head + `<section class="card pcard"><h2 class="ph2">Endstand</h2>${rk.map((x, i) => `<p class="${x === t ? 'bpcGood' : ''}">${i + 1}. Team ${TEAMC[x].name}: <b>${G.T[x].pts}</b></p>`).join('')}</section>`;
+  }
+  const luck = T.luck || 0, odds = tsOdds(luck);
+  const stp = tsStep(luck), nxt = TS_STEPS[stp + 1];
+  const luckHTML = `<div class="tscLuck"><div class="tscLuckBar">${TS_STEPS.slice(1).map(st => `<u style="left:${st.from / TS.luckMax * 100}%"></u>`).join('')}<i style="width:${Math.round(Math.min(luck, TS.luckMax) / TS.luckMax * 100)}%"></i></div><span>${tsIco('luck', 20)} Glück ${luck}/${TS.luckMax} · Stufe ${stp + 1}${nxt ? ` <small>(nächste ab ${nxt.from})</small>` : ''}</span>
+    <div class="tscOdds">${odds.map((v, i) => `<em style="--rc:${TS_RAR[i].c}">${TS_RAR[i].n} ${v} %</em>`).join('')}</div></div>`;
+  if (G.phase === 'shop') {
+    if (T.picked) return head + `<section class="card pcard"><p class="psub">Gewählt:</p><div class="tscShop">${tsCardHTML(T.picked, 'disabled')}</div><p class="psub">Warten auf die anderen Teams …</p></section>`;
+    return head + `<section class="card pcard"><p class="psub">Nach Runde ${G.round} von ${G.rounds}${T.under ? ' · <b>Underdog-Bonus!</b>' : ''}</p><h2 class="ph2">Wählt 1 von 3</h2>
+      <div class="tscShop">${(T.offer || []).map(id => tsCardHTML(id, `data-ts="pick" data-id="${id}"`)).join('')}</div>
+      <p class="psub tscNote">Nehmt ihr etwas Episches oder Legendäres, fängt euer Glück wieder bei null an.</p>${luckHTML}</section>`;
+  }
+  if (G.phase !== 'play') return head + `<section class="card pcard"><h2 class="ph2">${G.phase === 'settle' ? 'Runde läuft aus …' : G.busy ? 'Achtung, schaut auf den Fernseher!' : 'Gleich geht’s los'}</h2><p class="psub">Schaut auf den Fernseher.</p></section>${luckHTML}`;
+  const sel = T.sel, left = T.left || 0;
+  const bag = (T.bag || []).map((id, i) => `<button class="tscBag${sel === i ? ' on' : ''}" data-ts="sel" data-i="${i}" style="--rc:${TS_RAR[TS_CARDS[id].r].c}"><span>${tsIco(id, 38)}</span><small>${TS_CARDS[id].n}</small></button>`).join('');
+  const canThrow = left > 0 && !G.busy;
+  const ups = Object.entries(T.up || {}).filter(([, v]) => v).map(([id, v]) => `<span title="${TS_CARDS[id].n}">${tsIco(id, 34)}${v > 1 ? '×' + v : ''}</span>`).join('');
+  return head + `<section class="card pcard"><p class="psub">Runde ${G.round} von ${G.rounds} · noch <b>${left}</b> ${left === 1 ? 'Wurf' : 'Würfe'}</p>
+    <h2 class="ph2">${G.busy && left > 0 ? '⏸ Kurz warten – schaut auf den Fernseher!' : !canThrow ? 'Alle Münzen geworfen' : sel != null && T.bag[sel] ? `${TS_CARDS[T.bag[sel]].n} einwerfen:` : 'Münze einwerfen:'}</h2>
+    <div class="gscBtns">${[0, 1, 2].map(z => `<button class="gscB${sel != null ? ' ani' : ''}" data-ts="throw" data-z="${z}"${canThrow ? '' : ' disabled'}>${['⬅️', '⬇️', '➡️'][z]}<b>${TS_ZN[z]}</b></button>`).join('')}</div>
+    ${bag ? `<h3 class="tscH">Eure Spezialmünzen <small>(antippen, dann Richtung wählen · kostet einen Wurf)</small></h3><div class="tscBags">${bag}</div>` : ''}
+    ${ups ? `<h3 class="tscH">Euer Automat</h3><div class="tscUps">${ups}</div>` : ''}</section>`;
+}
+
+// ---------- Fernseher ----------
+function TierSchieberei() {
+  const g = { id:'tsp', phase:'intro', round:0, teams:[], T:{}, m:{}, geo:{}, cab:{}, raf:0, lastT:0, acc:0, time:0, shopEnd:0, roundEnd:0, iv:0 };
+  const rnd = Math.random, M = () => spMatter();
+  g.pub = () => ({ id:'tsp', phase:g.phase, round:g.round, rounds:TS.rounds, teams:g.teams,
+    T:Object.fromEntries(g.teams.map(t => { const s = g.T[t]; if (!s) return [t, { pts:0, left:0, bag:[], luck:0 }]; return [t, { pts:s.pts, left:s.left, bag:s.bag, sel:s.sel, offer:s.offer, picked:s.picked, luck:s.luck, up:s.up, under:s.under }]; })), busy:qBusy });
+  g.stop = () => { g.alive = false; cancelAnimationFrame(g.raf); clearInterval(g.iv); $('#hugo').classList.remove('away'); };
+  const wait = ms => new Promise(res => setTimeout(res, ms)).then(() => { if (!g.alive) throw STOP; });
+  const auto = t => teamPhones(t) === 0;
+  const throwsOf = t => TS.throws + (g.T[t].up.throw6 ? 1 : 0);
+  window._tsg = g;   // für Tests
+
+  g.run = async () => {
+    g.teams = realTeams();
+    await introCard(g, [
+      'Jedes Team hat seinen <b>eigenen Münzschieber</b>. Alle werfen <b>gleichzeitig</b> am Handy: links, Mitte oder rechts. <b>5 Münzen</b> pro Runde.',
+      '<b>Punkte</b> gibt es für jede Münze, die vorne herunterfällt.',
+      'Nach jeder Runde wählt ihr <b>1 von 3 Karten</b>: <b>Spezialmünzen</b> (einmalig) oder <b>Upgrades</b> für euren Automaten (bleiben).',
+      'Karten sind <b>gewöhnlich, selten, episch oder legendär</b>. Jede gefallene Münze gibt <b>Glück</b>: ab 8 gibt es Episches, ab 16 Legendäres. Wer Episches oder Legendäres nimmt, fängt beim Glück wieder bei null an.'],
+      'Meine Schieberei! Baut euren Automaten aus, sammelt Glück und hütet euch vor fremden Affen. Viel Glück, ihr braucht es!');
+    $('#hugo').classList.add('away');
+    g.teams.forEach(t => {
+      g.T[t] = { pts:0, left:0, bag:[], sel:null, offer:null, picked:null, cool:0, luck:0, up:{}, under:false, sideL:0, sideR:0, iced:false };
+      const geo = Object.assign({}, SP_GEO); g.geo[t] = geo;
+      const m = SpMachine({ geo }); m.setup(TS.startCoins, []); for (let i = 0; i < 60; i++) m.step(1 / 60, false);
+      g.m[t] = m;
+    });
+    render(); loop();
+    g.iv = setInterval(autoPlay, 900);
+    for (g.round = 1; g.round <= TS.rounds; g.round++) {
+      g.phase = 'prep'; g.teams.forEach(t => { g.T[t].left = throwsOf(t); g.T[t].sel = null; });
+      big(`RUNDE ${g.round}`, g.round === TS.rounds ? 'Letzte Runde!' : `von ${TS.rounds}`, 1400); Snd.whoosh(); renderSide(); renderShop(); sync();
+      await wait(1600);
+      roundStart(); await qIdle();
+      g.phase = 'play'; g.roundEnd = performance.now() + TS.roundSecs * 1000; renderSide(); sync();
+      await new Promise(res => { const ck = () => { if (!g.alive) return res(); if (!qBusy && (g.teams.every(t => g.T[t].left <= 0) || performance.now() > g.roundEnd)) res(); else setTimeout(ck, 300); }; ck(); });
+      if (!g.alive) throw STOP;
+      g.phase = 'settle'; renderSide(); sync();
+      await wait(TS.settle * 1000); await qIdle();
+      g.teams.forEach(t => { const s = g.T[t]; if (s.edgeLeft > 0 && --s.edgeLeft === 0) { s.up.edge = 0; } });
+      g.teams.forEach(t => unfreeze(t));
+      if (g.round < TS.rounds) await shop();
+    }
+    g.phase = 'settle'; await wait(2500);
+    g.phase = 'final'; sync(); cancelAnimationFrame(g.raf); clearInterval(g.iv);
+    const top = Math.max(1, ...g.teams.map(t => g.T[t].pts));
+    finishGame(g, [0, 1, 2, 3, 4].map(t => g.teams.includes(t) ? g.T[t].pts : -1e9), {
+      disp: [0, 1, 2, 3, 4].map(t => g.teams.includes(t) ? `${g.T[t].pts} Pkt` : '–'),
+      bar: [0, 1, 2, 3, 4].map(t => g.teams.includes(t) ? Math.round(g.T[t].pts / top * 100) : 0) });
+  };
+
+  // ---------- Shop: 1 aus 3 ----------
+  const avail = (t, id) => { const C = TS_CARDS[id]; return !(C.max && (g.T[t].up[id] || 0) >= C.max); };
+  function rollRar(luck) { const o = tsOdds(luck); let x = rnd() * o.reduce((a, b) => a + b, 0); for (let i = 0; i < 4; i++) { x -= o[i]; if (x < 0) return i; } return 0; }
+  function cardOf(t, rar, not) {
+    for (let r = rar; r >= 0; r--) { const ids = TS_IDS.filter(id => TS_CARDS[id].r === r && avail(t, id) && !not.includes(id)); if (ids.length) return pick(ids); }
+    return pick(TS_IDS.filter(id => avail(t, id) && !not.includes(id)));
+  }
+  function makeOffer(t) {
+    const s = g.T[t], out = [];
+    for (let i = 0; i < 3; i++) out.push(cardOf(t, rollRar(s.luck), out));
+    if (s.under && Math.max(...out.map(id => TS_CARDS[id].r)) < 1) out[0] = cardOf(t, 1 + (rnd() < .3 ? 1 : 0), out.slice(1));
+    return out.filter(Boolean);
+  }
+  async function shop() {
+    g.phase = 'shop';
+    const pts = g.teams.map(t => g.T[t].pts), lo = Math.min(...pts), hi = Math.max(...pts);
+    g.teams.forEach(t => { const s = g.T[t]; s.under = hi > lo && s.pts === lo; s.offer = makeOffer(t); s.picked = null; });
+    g.shopEnd = performance.now() + TS.shopSecs * 1000;
+    hugo(pick(['Hugos Wühltisch hat geöffnet! Jedes Team nimmt sich eine Karte.', 'Upgrade-Zeit! Baut euren Automaten aus.', 'Was darf’s sein? Eins von drei!']), 3500);
+    renderShop(); sync();
+    await new Promise(res => { const ck = () => { if (!g.alive) return res(); if (g.teams.every(t => g.T[t].picked) || performance.now() > g.shopEnd) res(); else setTimeout(ck, 300); }; ck(); });
+    if (!g.alive) throw STOP;
+    g.teams.forEach(t => { const s = g.T[t]; if (!s.picked) s.picked = pick(s.offer); take(t, s.picked); });
+    await wait(900);
+    g.phase = 'prep'; render();
+    g.teams.filter(t => TS_CARDS[g.T[t].picked].r >= 2).forEach(t => { const C = TS_CARDS[g.T[t].picked];
+      enqueue({ team:t, ico:g.T[t].picked, title:`${TS_RAR[C.r].n}: ${C.n}`, sub:`Team ${TEAMC[t].name} – ${C.txt}`, col:TS_RAR[C.r].c, snd:C.r === 3 ? 'fanfare' : 'lucky', after:2600 }); });
+    await qIdle();
+  }
+  g.take = (t, id) => take(t, id);
+  function take(t, id) {
+    const s = g.T[t], C = TS_CARDS[id];
+    if (C.r >= 2) s.luck = 0;
+    if (id === 'edge') s.edgeLeft = TS.edgeRounds;
+    if (C.t === 'coin') { s.bag.push(id); return; }
+    s.up[id] = (s.up[id] || 0) + 1;
+    const m = g.m[t], G = g.geo[t];
+    if (id === 'turbo') G.PERIOD = SP_GEO.PERIOD * .62;
+    if (id === 'wall') {
+      const side = s.up.wall === 1 ? (s.sideR > s.sideL ? 'R' : 'L') : (s.wallSide === 'L' ? 'R' : 'L');
+      s.wallSide = s.wallSide ? 'LR' : side;
+      const x = side === 'L' ? -15 : G.W + 15, h = G.FRONT - G.SIDE_END + 40;
+      M().Composite.add(m.engine.world, M().Bodies.rectangle(x, G.SIDE_END - 20 + h / 2, 30, h, { isStatic:true, friction:.05, restitution:0, label:'wall' }));
+    }
+  }
+  function autoPlay() {
+    if (!g.alive) return;
+    g.teams.forEach(t => {
+      if (!auto(t)) return; const s = g.T[t];
+      if (g.phase === 'play') {
+        if (s.bag.length && s.sel == null && rnd() < .3) s.sel = 0;
+        if (s.left > 0) doThrow(t, Math.floor(rnd() * 3));
+      } else if (g.phase === 'shop' && !s.picked && rnd() < .4) { s.picked = pick(s.offer); renderShop(); sync(); }
+    });
+  }
+
+  function roundStart() {
+    g.teams.filter(t => g.T[t].up.zins).forEach(t => { const n = g.T[t].up.zins;
+      enqueue({ team:t, ico:'zins', title:'Sparschwein', sub:`Team ${TEAMC[t].name} bekommt ${n === 1 ? 'eine Gratis-Münze' : n + ' Gratis-Münzen'}.`, col:TS_RAR[1].c, snd:'coin', pre:500, after:1300,
+        run:() => { for (let i = 0; i < n; i++) setTimeout(() => { if (g.alive) g.m[t].throwItem('coin', 1, {}); }, i * 300); } }); });
+    g.teams.filter(t => g.T[t].up.affe).forEach(a => enqueue({ team:a, ico:'affe', title:'Affenalarm!', sub:`Der Affe von Team ${TEAMC[a].name} klaut bei allen anderen die vorderste Münze.`, col:'#a8743f', after:2300, all:true, run:() => {
+      g.teams.filter(v => v !== a).forEach(v => {
+        const m = g.m[v], cand = m.items.filter(it => it.kind === 'coin' && !it.sp && !it.gold);
+        if (!cand.length) return;
+        const it = cand.reduce((b, x) => x.body.position.y > b.body.position.y ? x : b), p = pos(it);
+        const side = p.x < SP_GEO.W / 2 ? -1 : 1;
+        it.marked = true;
+        g.apes[v] = { it, t0:g.time, side, tx:p.x, ty:p.y, grabbed:false };
+      }); Snd.pop(); } }));
+  }
+  // Hugos Schlitten: fliegt quer über das Brett und wirft 3 Geschenke ab
+  g.sleighs = {};
+  const HUGO_IMG = new Image(); HUGO_IMG.src = ART.bust.Hugo;
+  function sleigh(t) {
+    const W = SP_GEO.W, xs = [.22, .5, .78].map(f => f * W + (rnd() - .5) * 20);
+    g.sleighs[t] = { t0:g.time, dur:2.4, xs, dropped:0 }; Snd.whoosh();
+  }
+  function drawSleigh(t, c, time) {
+    const S = g.sleighs[t]; if (!S) return;
+    const W = SP_GEO.W, k = (g.time - S.t0) / S.dur;
+    if (k > 1) { delete g.sleighs[t]; return; }
+    const x = -50 + (W + 100) * k, y = 70 + Math.sin(k * Math.PI * 2) * 6;
+    while (S.dropped < 3 && x > S.xs[S.dropped]) {
+      const dx = S.xs[S.dropped]; S.dropped++;
+      const it = g.m[t].placeAt('present', dx, 125 + rnd() * 30, { present:true }); const p = pos(it);
+      fx(t).sparkle(p.x, p.y, 14, '#ffd23f'); fx(t).ring(p.x, p.y, 18); Snd.pop();
+    }
+    // Glitzerspur
+    if (rnd() < .5) fx(t).sparkle(x - 30, y + 8, 2, '#fff6c2');
+    c.save(); c.translate(x, y); c.scale(1.35, 1.35);
+    c.beginPath(); c.moveTo(-26, 12); c.quadraticCurveTo(-30, 20, -20, 20); c.lineTo(22, 20); c.quadraticCurveTo(30, 20, 28, 12); c.lineWidth = 3; c.strokeStyle = '#c98a12'; c.lineCap = 'round'; c.stroke();
+    c.beginPath(); c.moveTo(-24, -2); c.lineTo(-24, 8); c.quadraticCurveTo(-24, 15, -16, 15); c.lineTo(18, 15); c.quadraticCurveTo(26, 15, 26, 7); c.lineTo(26, 2); c.lineTo(-10, 2); c.lineTo(-10, -4); c.quadraticCurveTo(-18, -10, -24, -2); c.closePath();
+    c.fillStyle = '#e8343f'; c.fill(); c.lineWidth = 2; c.strokeStyle = SP_INK; c.stroke();
+    c.beginPath(); c.moveTo(-20, 8); c.lineTo(22, 8); c.lineWidth = 1.6; c.strokeStyle = '#ffd23f'; c.stroke();
+    if (HUGO_IMG.complete && HUGO_IMG.naturalWidth) c.drawImage(HUGO_IMG, -9, -36, 38, 38);
+    for (let i = S.dropped; i < 3; i++) { c.save(); c.translate(-16 + (i - S.dropped) * 0, -6 - (i - S.dropped) * 7); drawPresent(c, 0, 0, 0, .55); c.restore(); }
+    c.restore();
+  }
+  function drawPresent(c, x, y, a, s) {
+    c.save(); c.translate(x, y); c.rotate(a || 0); c.scale(s, s);
+    c.beginPath(); c.roundRect(-10.5, -10.5, 21, 21, 3); c.fillStyle = '#e8343f'; c.fill(); c.lineWidth = 1.8; c.strokeStyle = SP_INK; c.stroke();
+    c.fillStyle = '#ffd23f'; c.fillRect(-2.5, -10.5, 5, 21); c.fillRect(-10.5, -2.5, 21, 5);
+    c.beginPath(); c.ellipse(-4, -12, 4, 2.6, -.5, 0, Math.PI * 2); c.ellipse(4, -12, 4, 2.6, .5, 0, Math.PI * 2); c.fillStyle = '#ffd23f'; c.fill(); c.lineWidth = 1.2; c.stroke();
+    c.fillStyle = 'rgba(255,255,255,.35)'; c.fillRect(-8.5, -8.5, 4, 4);
+    c.restore();
+  }
+  // Affe als Figur: läuft von der Seite zur Münze, schnappt sie und rennt damit weg
+  g.apes = {};
+  const APE = { run:.75, grab:.25, away:.8 };
+  function drawOver(t, c, time) {
+    const A = g.apes[t]; if (!A) return;
+    const k = g.time - A.t0, G = SP_GEO, sx = A.side < 0 ? -26 : G.W + 26;
+    let x, y, carry = false;
+    if (k < APE.run) { const e = k / APE.run, ee = e * e * (3 - 2 * e); x = sx + (A.tx - sx) * ee; y = A.ty - Math.abs(Math.sin(e * Math.PI * 3)) * 10; if (!A.it.removed) { const p = pos(A.it); A.tx = p.x; A.ty = p.y; } }
+    else if (k < APE.run + APE.grab) { x = A.tx; y = A.ty - 4; if (!A.grabbed) { A.grabbed = true; if (g.m[t].items.includes(A.it)) g.m[t].remove(A.it); A.it.removed = true; puff(t, A.tx, A.ty, '#a8743f', 10); Snd.pop(); } carry = true; }
+    else if (k < APE.run + APE.grab + APE.away) { const e = (k - APE.run - APE.grab) / APE.away, ee = e * e; x = A.tx + (sx - A.tx) * ee; y = A.ty - Math.abs(Math.sin(e * Math.PI * 3)) * 10; carry = true; }
+    else { delete g.apes[t]; fx(t).pop(A.side < 0 ? 20 : G.W - 20, A.ty - 10, 'geklaut!', 'bad'); return; }
+    // Ziel markieren, solange der Affe hinläuft
+    if (!carry && A.it && !A.it.removed) { const pu = .5 + .5 * Math.sin(time * 14); c.beginPath(); c.arc(A.tx, A.ty, 17 + pu * 3, 0, Math.PI * 2); c.lineWidth = 3; c.strokeStyle = `rgba(255,90,90,${(.6 + pu * .4).toFixed(2)})`; c.stroke(); }
+    // Körper, Schwanz, Kopf
+    c.save(); c.translate(x, y); c.scale(1.3, 1.3);
+    const fl = A.side < 0 ? (carry ? -1 : 1) : (carry ? 1 : -1);
+    c.beginPath(); c.moveTo(-8 * fl, 14); c.quadraticCurveTo(-22 * fl, 18, -18 * fl, 2 + Math.sin(time * 10) * 3); c.lineWidth = 3.5; c.strokeStyle = '#7a5129'; c.lineCap = 'round'; c.stroke();
+    c.beginPath(); c.ellipse(0, 12, 10, 12, 0, 0, Math.PI * 2); c.fillStyle = '#a8743f'; c.fill(); c.lineWidth = 2; c.strokeStyle = SP_INK; c.stroke();
+    c.beginPath(); c.ellipse(0, 14, 6, 8, 0, 0, Math.PI * 2); c.fillStyle = '#f1c99a'; c.fill();
+    const im = TS_ICO_IMG.affe; if (im && im.complete) c.drawImage(im, -17, -22, 34, 34);
+    if (carry) { c.beginPath(); c.moveTo(-8, 6); c.lineTo(-10, -18); c.moveTo(8, 6); c.lineTo(10, -18); c.lineWidth = 4; c.strokeStyle = '#a8743f'; c.stroke(); spPlainCoin(c, 0, -26, 0, 1, TEAMC[t]); }
+    c.restore();
+  }
+  // ---------- Ereignisse nacheinander: Ansage unten, betroffener Automat hervorgehoben, Werfen pausiert ----------
+  g.q = []; let qBusy = false;
+  const sleep = ms => new Promise(r => setTimeout(r, ms));
+  function enqueue(ev) { g.q.push(ev); pump(); }
+  async function pump() {
+    if (qBusy) return; qBusy = true; sync(); renderSide();
+    while (g.q.length && g.alive) {
+      const ev = g.q.shift(), t0 = performance.now();
+      focus(ev.team); showEv(ev); (Snd[ev.snd || 'lucky'] || Snd.lucky)();
+      await sleep(ev.pre != null ? ev.pre : 1300); if (!g.alive) break;
+      if (ev.all) focus(null);
+      try { if (ev.run) ev.run(); } catch (e) { console.error(e); }
+      await sleep(ev.after || 1800);
+      hideEv(); focus(null); await sleep(350);
+      if (g.phase === 'play') g.roundEnd += performance.now() - t0;   // Rundenzeit läuft in der Pause nicht weiter
+    }
+    qBusy = false; renderSide(); sync();
+  }
+  const qIdle = () => new Promise(res => { const ck = () => { if (!g.alive || (!qBusy && !g.q.length)) res(); else setTimeout(ck, 200); }; ck(); });
+  function focus(t) {
+    const grid = document.querySelector('.tsGrid'); if (!grid) return;
+    grid.classList.toggle('hasFocus', t != null);
+    g.teams.forEach(x => { const col = document.getElementById('tsBox' + x); if (col) col.parentElement.classList.toggle('focus', x === t); });
+  }
+  function showEv(ev) {
+    const el = document.getElementById('tsEv'); if (!el) return;
+    el.style.setProperty('--ec', ev.col || '#ffd36b');
+    el.style.setProperty('--tc', ev.team != null ? TEAMC[ev.team].c : '#ffd36b');
+    el.innerHTML = `<span class="e">${tsIco(ev.ico || 'luck', 64)}</span><div><b>${ev.title}</b><small>${ev.sub || ''}</small></div>`;
+    el.hidden = false; el.classList.remove('in'); void el.offsetWidth; el.classList.add('in');
+  }
+  function hideEv() { const el = document.getElementById('tsEv'); if (el) el.hidden = true; }
+  // ---------- Würfe und Effekte ----------
+  function doThrow(t, z) {
+    const s = g.T[t], m = g.m[t];
+    if (g.phase !== 'play' || qBusy || g.time < s.cool || s.left <= 0) return;
+    let sp = null;
+    if (s.sel != null && s.bag[s.sel]) { sp = s.bag.splice(s.sel, 1)[0]; }
+    s.sel = null; s.left--;
+    s.cool = g.time + TS.cool;
+    // zugbasiert: was beim letzten eigenen Wurf ausgelöst wurde, wirkt jetzt
+    unfreeze(t);
+    m.items.filter(it => it.sp === 'fire' && it.ready).forEach(it => fireBoom(t, it));
+    const X = [.2, .5, .8][z] * SP_GEO.W;
+    if (!sp) { m.throwItem('coin', z, {}); Snd.tick(); }
+    else {
+      const C = TS_CARDS[sp];
+      float(t, X, 10, `${C.n}!`);
+      if (sp === 'rain') { Snd.lucky(); scatter(t, 4, {}); }
+      else if (sp === 'goldrain') enqueue({ team:t, ico:'goldrain', title:'Goldregen!', sub:`Bei Team ${TEAMC[t].name} prasseln 6 Goldmünzen aufs Brett.`, col:TS_RAR[3].c, snd:'fanfare', after:2600, run:() => scatter(t, 6, { gold:true }) });
+      else if (sp === 'xxl') { m.throwItem('xxl', z, {}); Snd.drum(); }
+      else if (sp === 'hugo') enqueue({ team:t, ico:'hugo', title:'Hugos Schlitten!', sub:`Hugo fliegt über den Automaten von Team ${TEAMC[t].name} und wirft 3 Geschenke ab.`, col:TS_RAR[3].c, snd:'fanfare', after:3000, run:() => sleigh(t) });
+      else if (sp === 'gold') { Snd.lucky(); const c2 = shuffle(m.items.filter(it => it.kind === 'coin' && !it.gold && !it.sp)).slice(0, 2);
+        c2.forEach(it => { it.gold = true; const p = pos(it); puff(t, p.x, p.y, '#ffe36a', 12); }); }
+      else if (sp === 'bomb') { m.throwItem('bomb', z, { sp:'bomb' }); Snd.pop(); }
+      else { m.throwItem('coin', z, { sp }); Snd.pop(); }
+    }
+    renderSide(); sync();
+  }
+  const pos = it => it.body.position;
+  const push = (it, vx, vy) => M().Body.setVelocity(it.body, { x:vx, y:vy });
+  function fx(t) { return g.cab[t] || { sparkle(){}, ring(){}, pop(){}, shake(){}, fall(){}, explode(){} }; }
+  function puff(t, x, y, col, n) { fx(t).sparkle(x, y, n || 14, col); fx(t).ring(x, y, 18); }
+  function float(t, x, y, txt) { fx(t).pop(x, y, txt, ''); }
+  function landEffect(t, it) {
+    it.ready = true; const p = pos(it);
+    if (it.sp === 'ice') {
+      g.T[t].iced = true; g.m[t].items.forEach(o => { o.body.frictionAir = .012; });
+      puff(t, p.x, p.y, '#bfe9ff', 22); Snd.whoosh(); float(t, p.x, p.y - 20, 'Eiszeit!');
+    } else if (it.sp === 'magnet') { it.pullUntil = g.time + 1.8; puff(t, p.x, p.y, '#ff8a8a', 12); Snd.pling(); float(t, p.x, p.y - 20, 'Magnet!'); }
+    else if (it.sp === 'bomb') { it.boomAt = g.time + 1.1; }
+    else if (it.sp === 'fire') { puff(t, p.x, p.y, '#ff9a4a', 10); float(t, p.x, p.y - 20, 'glüht …'); }
+  }
+  function unfreeze(t) {
+    const s = g.T[t]; if (!s || !s.iced) return; s.iced = false;
+    g.m[t].items.forEach(o => { o.body.frictionAir = (SP_SHAPES[o.kind] || SP_SHAPES.coin).air; });
+  }
+  function scatter(t, n, meta) {
+    for (let i = 0; i < n; i++) setTimeout(() => { if (!g.alive) return; const m = g.m[t], x = 15 + rnd() * (SP_GEO.W - 30), y = 85 + rnd() * 75;
+      const it = m.placeAt('coin', x, y, Object.assign({}, meta)); const p = pos(it); fx(t).sparkle(p.x, p.y, 8, meta.gold ? '#ffe36a' : '#bfe3ff'); fx(t).ring(p.x, p.y, 14); Snd.tick(); }, i * 170);
+  }
+  function fireBoom(t, it) {
+    const m = g.m[t], p = pos(it);
+    m.items.forEach(o => { if (o === it) return; const q = pos(o), dx = q.x - p.x, dy = q.y - p.y, d = Math.hypot(dx, dy); if (d < 95 && dy > -20) { const k = 1 - d / 95 * .4; push(o, dx / Math.max(d, 1) * 2 * k, 13 * k); } });
+    m.remove(it); puff(t, p.x, p.y, '#ff7a2b', 26); fx(t).shake(4); Snd.boom(); float(t, p.x, p.y - 18, 'FEUER!');
+  }
+  function bombBoom(t, it) {
+    const m = g.m[t], p = pos(it);
+    m.items.forEach(o => { if (o === it) return; const q = pos(o), dx = q.x - p.x, dy = q.y - p.y, d = Math.hypot(dx, dy); if (d < 85 && d > .1) { const k = (1 - d / 85 * .5) * 9; push(o, dx / d * k, dy / d * k); } });
+    m.remove(it); puff(t, p.x, p.y, '#ffd36b', 30); fx(t).shake(6); Snd.boom(); float(t, p.x, p.y - 18, 'BUMM!');
+  }
+  g.onAct = (pid, t, a) => {
+    if (!a || a.ts == null || !g.T[t]) return; const s = g.T[t];
+    if (a.ts === 'throw') doThrow(t, +a.z);
+    else if (a.ts === 'sel') { const i = +a.i; s.sel = s.sel === i ? null : (s.bag[i] ? i : null); renderSide(); sync(); }
+    else if (a.ts === 'pick' && g.phase === 'shop' && !s.picked && s.offer.includes(a.id)) { s.picked = a.id; Snd.pling(); renderShop(); sync(); }
+  };
+
+  // ---------- Schleife ----------
+  function score(t, o, v, label) {
+    const s = g.T[t]; s.pts += v; s.luck = Math.min(TS.luckMax, s.luck + 1);
+    fx(t).fall(o, label || '+' + v, v > 1 ? 'big' : '');
+    if (v > 1) Snd.lucky(); else Snd.coin();
+    scoreDirty = true;
+  }
+  function loop() {
+    g.lastT = performance.now();
+    const fr = now => {
+      if (!g.alive) return;
+      const dt = Math.min(.05, (now - g.lastT) / 1000); g.lastT = now; g.time += dt; g.acc += dt;
+      while (g.acc >= 1 / 60) {
+        g.acc -= 1 / 60;
+        g.teams.forEach(t => {
+          const m = g.m[t], s = g.T[t];
+          m.items.forEach(it => {
+            if (it.pullUntil && g.time < it.pullUntil) m.items.forEach(o => { if (o === it) return; const q = pos(o), dx = SP_GEO.W / 2 - q.x; if (Math.abs(dx) > 30) M().Body.setVelocity(o.body, { x:o.body.velocity.x + Math.sign(dx) * .18, y:o.body.velocity.y + .04 }); });
+            if (it.boomAt && g.time > it.boomAt) { it.boomAt = 0; bombBoom(t, it); }
+          });
+          const outs = m.step(1 / 60, g.phase !== 'intro');
+          m.landed.forEach(it => { if (it.sp && !it.ready) landEffect(t, it); if (s.iced) it.body.frictionAir = .012; });
+          for (const o of outs) {
+            const it = o.it;
+            if (o.where !== 'front') { if (o.x < SP_GEO.W / 2) s.sideL++; else s.sideR++; fx(t).fall(o); continue; }
+            let v = it.kind === 'xxl' ? 5 : it.present ? 4 : it.gold ? 3 : 1;
+            if (s.up.tor && o.x > SP_GEO.W / 3 && o.x < SP_GEO.W * 2 / 3) v *= 2;
+            if (s.edgeLeft > 0) v += 1;
+            score(t, o, v);
+          }
+          if (s.up.hole) {
+            const H = TS_HOLE;
+            m.items.slice().forEach(it => { const p = pos(it); if (it.kind !== 'bomb' && Math.hypot(p.x - H.x, p.y - H.y) < H.catchR) {
+              m.remove(it); const v = 2; s.pts += v; s.luck = Math.min(TS.luckMax, s.luck + 1); puff(t, H.x, H.y, '#ffe36a', 16); float(t, H.x, H.y - 14, '+2'); Snd.lucky(); scoreDirty = true; } });
+          }
+        });
+      }
+      g.teams.forEach(t => { if (g.cab[t]) g.cab[t].draw(g.m[t], dt, g.time, { under:(c, time) => drawUnder(t, c, time), over:(c, time) => { drawOver(t, c, time); drawSleigh(t, c, time); } }); });
+      if (scoreDirty && now - lastScore > 300) { scoreDirty = false; lastScore = now; renderScores(); sync(); }
+      const tl = document.getElementById('tsTime'); if (tl) tl.textContent = g.phase === 'play' ? Math.max(0, Math.ceil((g.roundEnd - performance.now()) / 1000)) + ' s' : g.phase === 'shop' ? Math.max(0, Math.ceil((g.shopEnd - performance.now()) / 1000)) + ' s' : '';
+      g.raf = requestAnimationFrame(fr);
+    };
+    g.raf = requestAnimationFrame(fr);
+  }
+  let scoreDirty = false, lastScore = 0;
+
+  // Upgrades sichtbar auf dem Brett: Glücksloch, Seitenbanden, Goldene Kante, Eis
+  function drawUnder(t, c, time) {
+    const s = g.T[t], G = SP_GEO; if (!s) return;
+    if (s.iced) { c.fillStyle = 'rgba(170,225,255,.18)'; c.fillRect(0, 0, G.W, G.FRONT); }
+    if (s.up.hole) {
+      const H = TS_HOLE, pu = .5 + .5 * Math.sin(time * 4);
+      c.globalAlpha = .35 + pu * .3; c.drawImage(spGlow('#ffd23f'), H.x - 34, H.y - 34, 68, 68); c.globalAlpha = 1;
+      const hg = c.createRadialGradient(H.x, H.y + 2, 2, H.x, H.y, H.r); hg.addColorStop(0, '#000'); hg.addColorStop(.7, '#140a12'); hg.addColorStop(1, '#3a2433');
+      c.beginPath(); c.arc(H.x, H.y, H.r, 0, Math.PI * 2); c.fillStyle = hg; c.fill(); c.lineWidth = 3; c.strokeStyle = '#f6c93b'; c.stroke();
+      c.fillStyle = '#ffe36a'; c.font = '700 9px Fredoka, sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('+2', H.x, H.y + H.r + 8);
+    }
+    const ws = s.wallSide || '';
+    for (const side of ['L', 'R']) if (ws.includes(side)) {
+      const x = side === 'L' ? -9 : G.W, gr = c.createLinearGradient(x, 0, x + 9, 0);
+      gr.addColorStop(0, '#5d6875'); gr.addColorStop(.5, '#eef3f8'); gr.addColorStop(1, '#5d6875');
+      c.fillStyle = gr; c.fillRect(x, G.SIDE_END - 4, 9, G.FRONT - G.SIDE_END + 4); c.lineWidth = 1.2; c.strokeStyle = SP_INK; c.strokeRect(x, G.SIDE_END - 4, 9, G.FRONT - G.SIDE_END + 4);
+    }
+    if (s.up.tor) { const pu = .5 + .5 * Math.sin(time * 3); c.fillStyle = `rgba(255,214,80,${(.12 + pu * .1).toFixed(2)})`; c.fillRect(G.W / 3, G.FRONT - 40, G.W / 3, 40); c.fillStyle = '#ffd23f'; c.fillRect(G.W / 3, G.FRONT - 4, G.W / 3, 4); c.fillStyle = '#ffe36a'; c.font = '700 9px Fredoka, sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('×2', G.W / 2, G.FRONT - 12); }
+    if (s.edgeLeft > 0) { const pu = .5 + .5 * Math.sin(time * 5); c.fillStyle = `rgba(255,214,80,${(.35 + pu * .35).toFixed(2)})`; c.fillRect(0, G.FRONT - 5, G.W, 5); }
+  }
+  // Spezialmünzen zeichnen (Hook für den Automaten)
+  function drawItem(c, x, y, a, s, meta, kind, time) {
+    if (meta.present) { drawPresent(c, x, y, a, s); return true; }
+    if (meta.gold) {
+      const pu = .5 + .5 * Math.sin(time * 4 + x); c.globalAlpha = .45 + pu * .35; c.drawImage(spGlow('#fff2a0'), x - 26 * s, y - 26 * s, 52 * s, 52 * s); c.globalAlpha = 1;
+      spPlainCoin(c, x, y, a, s, SP_GOLD);
+      const R = 6.2 * s; c.beginPath(); for (let i = 0; i < 10; i++) { const an = -Math.PI / 2 + i * Math.PI / 5, q = i % 2 ? R * .45 : R; c.lineTo(x + Math.cos(an) * q, y + Math.sin(an) * q); } c.closePath();
+      c.fillStyle = '#fffbe0'; c.fill(); c.lineWidth = 1.1; c.strokeStyle = '#a86a00'; c.stroke(); return true; }
+    if (meta.sp && meta.sp !== 'bomb') { tsSpecial(c, x, y, 13 * s, meta.sp, time, meta.sp === 'fire' && meta.ready); return true; }
+    return false;
+  }
+
+  // ---------- HTML ----------
+  function render() {
+    $('#screen').innerHTML = `<section class="tsx"><div class="tsTop"><h2>Hugos Schieberei</h2><span id="tsRound"></span><span class="tsTime" id="tsTime"></span></div>
+      <div class="tsGrid" style="grid-template-columns:repeat(${g.teams.length},minmax(0,1fr))">${g.teams.map(t => `<div class="tsCol" style="--c:${TEAMC[t].c};--t:${TEAMC[t].t}">
+        <div class="tsHead">${tchars(t).map(ch => bust(ch, TEAMC[t])).join('')}<b>${TEAMC[t].name}</b><strong id="tsPts${t}">0</strong></div>
+        <div class="tsInfo" id="tsInfo${t}"></div><div class="tsCv" id="tsBox${t}"></div><div class="tsUp" id="tsUp${t}"></div></div>`).join('')}</div>
+      <div class="tsEv" id="tsEv" hidden></div><div class="tsShop" id="tsShop" hidden></div></section>`;
+    g.teams.forEach(t => {
+      const box = document.getElementById('tsBox' + t); if (!box) return;
+      const ar = SP_VIEW.h / SP_VIEW.w, cw = Math.floor(Math.min(box.clientWidth, box.clientHeight / ar));
+      box.innerHTML = `<canvas class="spCv" id="tsCv${t}" width="${Math.round(cw * 1.6)}" height="${Math.round(cw * 1.6 * ar)}" style="width:${cw}px;height:${Math.round(cw * ar)}px"></canvas>`;
+      g.cab[t] = SpCabinet(document.getElementById('tsCv' + t), TEAMC[t], { plain:true, item:drawItem });
+      box.style.flex = 'none';
+    });
+    renderSide(); renderScores(); renderShop();
+  }
+  function renderScores() {
+    g.teams.forEach(t => { const el = document.getElementById('tsPts' + t); if (el) el.textContent = g.T[t].pts; });
+    const lead = Math.max(...g.teams.map(t => g.T[t].pts));
+    g.teams.forEach(t => { const el = document.getElementById('tsPts' + t); if (el) el.parentElement.classList.toggle('lead', lead > 0 && g.T[t].pts === lead); });
+    renderSide();
+  }
+  function renderSide() {
+    const r = document.getElementById('tsRound'); if (r) r.textContent = g.phase === 'shop' ? `Kartenwahl nach Runde ${g.round}` : `Runde ${Math.max(1, g.round)} / ${TS.rounds}${qBusy && g.phase === 'play' ? ' · ⏸ Pause' : ''}`;
+    g.teams.forEach(t => {
+      const s = g.T[t]; if (!s) return;
+      const el = document.getElementById('tsInfo' + t);
+      if (el) { const n = throwsOf(t); el.innerHTML = `<span class="tsLeft">${'●'.repeat(Math.max(0, s.left))}<i>${'●'.repeat(Math.max(0, n - s.left))}</i></span><span class="tsBagTv">${s.bag.map(id => tsIco(id, 26)).join('') || '<small>keine Spezialmünzen</small>'}</span>`; }
+      const up = document.getElementById('tsUp' + t);
+      if (up) { const ups = Object.entries(s.up).filter(([, v]) => v).map(([id, v]) => `<span style="--rc:${TS_RAR[TS_CARDS[id].r].c}" title="${TS_CARDS[id].n}">${tsIco(id, 28)}${id === 'edge' ? '<sub>' + s.edgeLeft + ' R.</sub>' : v > 1 ? '<sub>×' + v + '</sub>' : ''}</span>`).join('');
+        up.innerHTML = `<div class="tsLuck"><i style="width:${Math.round(Math.min(s.luck, TS.luckMax) / TS.luckMax * 100)}%"></i>${TS_STEPS.slice(1).map(st => `<u style="left:${st.from / TS.luckMax * 100}%"></u>`).join('')}<b>${tsIco('luck', 15)} Glück ${s.luck} · Stufe ${tsStep(s.luck) + 1}</b></div><div class="tsUps">${ups || '<small>noch keine Upgrades</small>'}</div>`; }
+    });
+  }
+  function renderShop() {
+    const el = document.getElementById('tsShop'); if (!el) return;
+    if (g.phase !== 'shop') { el.hidden = true; return; }
+    el.hidden = false;
+    const mini = id => { const C = TS_CARDS[id], R = TS_RAR[C.r]; return `<div class="tsMini" style="--rc:${R.c}"><span>${tsIco(id, 30)}</span><b>${C.n}</b><span class="tsMiniR"><i>${R.n}</i>${tsDurHTML(id)}</span></div>`; };
+    el.innerHTML = `<div class="tsShopIn"><h3>Jedes Team wählt 1 von 3 Karten am Handy</h3><div class="tsShopRow" style="grid-template-columns:repeat(${g.teams.length},1fr)">${g.teams.map(t => { const s = g.T[t];
+      return `<div class="tsOffer" style="--c:${TEAMC[t].c};--t:${TEAMC[t].t}"><b>${TEAMC[t].name}</b>${s.under ? '<em class="tsUnder">Underdog-Bonus</em>' : ''}${s.picked ? `<div class="tsPickedC">${mini(s.picked)}</div><small>gewählt ✓</small>` : `<div class="tsOpts">${s.offer.map(mini).join('')}</div><small>wählt noch …</small>`}<div class="tsLuck sm"><i style="width:${Math.round(Math.min(s.luck, TS.luckMax) / TS.luckMax * 100)}%"></i><b>Glück ${s.luck} · Stufe ${tsStep(s.luck) + 1}</b></div></div>`; }).join('')}</div>
+      <div class="tsRarLeg">${TS_RAR.map(R => `<span style="--rc:${R.c}">${R.n}</span>`).join('')}<small>Glück: ab 8 Episches, ab 16 Legendäres. Wer Episches oder Legendäres nimmt, fängt wieder bei 0 an.</small></div></div>`;
+  }
+  return g;
+}
+
+/* =================================================================
    SPIEL: MAZE MASTERS (Motto: Kommunikation)
    Fünf Zweierteams im selben Labyrinth. Läufer sieht nur den Lichtkegel seiner Taschenlampe,
    Navigator sieht die ganze Karte und lotst per Zuruf. Zwei Runden à 5 Minuten, danach Rollentausch.
@@ -8684,7 +9805,7 @@ function startPhone(room) {
   function render() {
     const conn = status === 'online' ? ['on', 'Live'] : status === 'local' ? ['on', 'Test'] : status === 'error' ? ['bad', 'Offline'] : ['', 'Verbinde'];
     let h = `<div class="pw"><div class="ptop"><b>Party <span>Buddy</span> · Spieleabend</b><span class="conn ${conn[0]}"><i></i>${conn[1]} · ${esc(room)}</span></div>`;
-    if (!S) h += `<section class="card pcard wait"><img class="bust" src="${ART.bust.Hugo}" alt="Hugo"><h2 class="ph2">Verbinde mit dem Fernseher …</h2><p class="psub">${waitedLong ? 'Dauert es zu lange? Prüft, ob der Spieleabend am Fernseher offen ist und der Raum-Code stimmt.' : 'Einen kleinen Moment.'}</p></section>`;
+    if (!S) h += `<section class="card pcard wait"><img class="bust" src="${ART.bust.Hugo}" alt="Hugo"><h2 class="ph2">Verbinde mit dem Fernseher …</h2><p class="psub">${status === 'error' ? esc('Keine Verbindung zum Server. ' + (NET_DIAG || 'Fehler wird geprüft …')) : waitedLong ? 'Dauert es zu lange? Prüft, ob der Spieleabend am Fernseher offen ist und der Raum-Code stimmt.' : 'Einen kleinen Moment.'}</p></section>`;
     else if (myTeam() < 0) h += pickHTML();
     else h += meHTML() + screenHTML();
     h += `</div>`;
@@ -8717,6 +9838,8 @@ function startPhone(room) {
     if (g.id === 'kr') return krHTML(g);
     if (g.id === 'sv') return svHTML(g);
     if (g.id === 'sp') return spHTML(g);
+    if (g.id === 'gsp') return gsCtlHTML(g, myTeam());
+    if (g.id === 'tsp') return tsCtlHTML(g, myTeam());
     if (g.id === 'mm') return '<div id="mmHost"></div>';
     if (g.id === 'bp') return bpCtlHTML(g, myTeam());
     if (g.id === 'leber') return lbCtlHTML(g, myTeam());
@@ -9083,6 +10206,8 @@ function startPhone(room) {
     root.querySelectorAll('[data-bp]').forEach(b => b.addEventListener('click', () => { if (b.disabled || !S || !S.g || S.g.id !== 'bp') return; const a = bpBtnAct(b, S.g, myTeam());
       if (a && (a.bp === 'hit' || a.bp === 'undo')) { root.querySelectorAll('[data-bp="hit"],[data-bp="undo"]').forEach(x => { x.disabled = true; }); b.classList.add('sent'); act(a); buzz([30, 30, 60]); setTimeout(() => { lastHTML = ''; render(); }, 2500); return; }   // bis der Fernseher antwortet gesperrt
       if (a) act(a); buzz(a && (a.bp === 'bet' || a.bp === 'card') ? [40, 40, 80] : 15); lastHTML = ''; render(); }));
+    root.querySelectorAll('[data-ts]').forEach(b => b.addEventListener('click', () => { if (b.disabled || !S || !S.g || S.g.id !== 'tsp') return; const k = b.dataset.ts; act({ ts:k, z:+b.dataset.z, i:+b.dataset.i, id:b.dataset.id }); buzz(k === 'bull' ? [60, 40, 120] : 25); if (k === 'throw') { b.disabled = true; setTimeout(() => { b.disabled = false; }, 700); } }));
+    root.querySelectorAll('[data-gs]').forEach(b => b.addEventListener('click', () => { if (b.disabled || !S || !S.g || S.g.id !== 'gsp') return; root.querySelectorAll('[data-gs]').forEach(x => { x.disabled = true; }); act({ gs:b.dataset.gs, z:+b.dataset.z }); buzz([30, 30, 60]); setTimeout(() => { lastHTML = ''; render(); }, 1500); }));
     root.querySelectorAll('[data-lb]').forEach(b => b.addEventListener('click', () => { if (b.disabled) return; b.disabled = true; act({ lb:'spin', n:+b.dataset.n }); buzz([40, 40, 80]); }));
     root.querySelectorAll('[data-kr]').forEach(b => b.addEventListener('click', () => { if (b.disabled) return; b.disabled = true; act(b.dataset.kr === 'pick' ? { kr:'pick', ch:b.dataset.ch } : { kr:'claim' }); buzz(30); }));
     root.querySelectorAll('[data-eid]').forEach(b => b.addEventListener('click', () => { if (b.disabled || !S.g) return; root.querySelectorAll('[data-eid]').forEach(x => { x.disabled = true; }); act({ ei: b.dataset.eid, w: S.g.wave, n: S.g.night }); buzz(35); }));
