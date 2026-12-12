@@ -91,6 +91,21 @@ button{font-family:inherit}
 .tEd h3{margin:0 0 8px;font-size:24px}
 .slot{display:grid;grid-template-columns:64px 1fr;gap:10px;align-items:center;margin-top:8px}
 .slot .bust{width:64px;height:64px}
+.slotBtn{display:flex;align-items:center;justify-content:space-between;font:600 22px var(--f);color:var(--ink);background:#fff;border:3px solid var(--ink);border-radius:14px;padding:6px 12px;width:100%;cursor:pointer;text-align:left;transition:transform .12s,box-shadow .12s}
+.slotBtn i{font-style:normal;opacity:.6}.slotBtn.empty{color:#8a7a86}
+.slotBtn:hover,.slotBtn:focus-visible{background:#fff3c4;box-shadow:0 0 0 4px var(--c);transform:translateY(-2px);outline:none}
+.pickOv{position:fixed;inset:0;background:rgba(20,10,20,.6);display:grid;place-items:center;z-index:90}
+.pickIn{padding:20px 24px;border-top:10px solid var(--c);max-width:900px}
+.pickIn h3{margin:0 0 12px;font-size:28px;text-align:center}
+.pickGrid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.pickChip{display:flex;flex-direction:column;align-items:center;gap:4px;font:inherit;color:var(--ink);background:#fff8ec;border:3px solid var(--ink);border-radius:16px;padding:10px 6px;cursor:pointer;transition:transform .12s,box-shadow .12s,background .12s}
+.pickChip .bust{width:70px;height:70px}.pickChip b{font-size:20px}
+.pickChip em{font-style:normal;font-size:13px;font-weight:700;color:#fff;background:var(--c);border-radius:999px;padding:0 8px}
+.pickChip:hover,.pickChip:focus-visible{background:#fff3c4;box-shadow:0 0 0 4px #ffd36b,0 6px 18px rgba(0,0,0,.3);transform:translateY(-4px) scale(1.04);outline:none}
+.pickChip.on{box-shadow:0 0 0 4px var(--c)}
+.pickActs{display:flex;justify-content:center;gap:12px;margin-top:14px}
+.pickActs .btn.ghost{color:var(--ink);background:#fff;border-color:var(--ink)}
+.btn.arm{background:linear-gradient(180deg,#ff8a6a,#e8343f);color:#fff}
 .slot select{font:600 22px var(--f);color:var(--ink);background:#fff;border:3px solid var(--ink);border-radius:14px;padding:6px 8px;width:100%}
 .tlive{float:right;font-size:15px;font-weight:700;padding:2px 10px;border:2px solid var(--ink);border-radius:99px;background:#fff;color:var(--muted)}
 .tlive.on{background:#3fd27a;color:var(--ink)}
@@ -2154,6 +2169,9 @@ button{font-family:inherit}
 .bpcClock{text-align:center;background:#13213d;color:#fff;border-radius:14px;padding:6px 10px;margin:8px 0;font-weight:700;font-size:18px}
 .bpcClock b{font-size:26px;font-variant-numeric:tabular-nums}.bpcClock.sd{background:#b8850b}
 .bp .bpRes{flex-wrap:nowrap;padding:8px 16px}.bp .bpRes .btn{white-space:nowrap}
+/* Klare Schrift ohne Konturen und Schatten; wo der Hintergrund unruhig ist, auf einer dunklen Tafel */
+#big span small,.menu h2,.gh2,.winner h2,.finWin h2,.spLogo,.mmTop h2,.bpTop h2,.bpNow b,.bpcNow b,.lbcNow b,.lbNowT b,.wlPrompt i,.gcover b,.tray .verdict.lose{-webkit-text-stroke:0!important;text-shadow:none!important;paint-order:normal!important}
+.lbPow,.lbGluck,.rvTeamName{-webkit-text-stroke:0!important;text-shadow:none!important;paint-order:normal!important;background:rgba(29,18,32,.88);border-radius:16px;padding:2px 14px}
 </style>
 </head>
 <body>
@@ -2445,19 +2463,34 @@ function renderLobby(fresh) {
     </div>
     <div class="lobbyR">
       <div class="eyebrow">Die fünf Teams · am Handy wählt jeder nur seine Teamfarbe</div>
-      <div class="teams">${T.teams.map((tm, i) => `<div class="card tEd" style="--c:${TEAMC[i].c};--t:${TEAMC[i].t}"><h3>Team ${TEAMC[i].name} <span class="tlive" data-live="${i}"></span></h3>${[0, 1].map(k => `<div class="slot">${tm[k] ? bust(tm[k], TEAMC[i]) : '<span class="bust" style="width:64px;height:64px;background:#fff8"></span>'}<select data-t="${i}" data-k="${k}" aria-label="Team ${TEAMC[i].name}, Person ${k + 1}">${opts(tm[k])}</select></div>`).join('')}</div>`).join('')}</div>
-      <div class="lobbyActs"><button class="btn" id="toMenu">Zur Spielauswahl</button></div>
+      <div class="teams">${T.teams.map((tm, i) => `<div class="card tEd" style="--c:${TEAMC[i].c};--t:${TEAMC[i].t}"><h3>Team ${TEAMC[i].name} <span class="tlive" data-live="${i}"></span></h3>${[0, 1].map(k => `<div class="slot">${tm[k] ? bust(tm[k], TEAMC[i]) : '<span class="bust" style="width:64px;height:64px;background:#fff8"></span>'}<button class="slotBtn${tm[k] ? '' : ' empty'}" data-t="${i}" data-k="${k}" aria-label="Team ${TEAMC[i].name}, Person ${k + 1} wählen">${tm[k] || '– leer –'}<i>▾</i></button></div>`).join('')}</div>`).join('')}</div>
+      <div class="lobbyActs"><button class="btn ghost" id="clrTeams">Alle Teams leeren</button><button class="btn" id="toMenu">Zur Spielauswahl</button></div>
     </div></section>`;
   if (T.qrOn) renderQR($('#qr'));
   $('#urlTxt').textContent = T.qrOn ? ctlURL().replace(/^https?:\/\//, '') : 'wird gleich freigeschaltet';
   showRoomChip();
   $('#qrTgl').addEventListener('click', () => { T.qrOn = !T.qrOn; Snd.pling(); renderLobby(false); });
   setNetNote(); refreshLive();
-  document.querySelectorAll('.slot select').forEach(s => s.addEventListener('change', () => {
-    const i = +s.dataset.t, k = +s.dataset.k, v = s.value;
+  // eigene Namensauswahl statt Dropdown (Dropdowns sind je nach System beim Hovern unleserlich)
+  const assign = (i, k, v) => {
     if (v) T.teams.forEach((tm, a) => tm.forEach((c, b) => { if (c === v && !(a === i && b === k)) tm[b] = ''; }));
     T.teams[i][k] = v; save(); renderLobby(false); sync();
+  };
+  document.querySelectorAll('.slotBtn').forEach(btn => btn.addEventListener('click', () => {
+    const i = +btn.dataset.t, k = +btn.dataset.k, cur = T.teams[i][k];
+    const where = n => { for (let a = 0; a < T.teams.length; a++) if (T.teams[a].includes(n)) return a; return -1; };
+    const ov = document.createElement('div'); ov.className = 'pickOv';
+    ov.innerHTML = `<div class="card pickIn" style="--c:${TEAMC[i].c};--t:${TEAMC[i].t}"><h3>Wer spielt in Team ${TEAMC[i].name}?</h3><div class="pickGrid">${CREW.map(n => { const w = where(n);
+      return `<button class="pickChip${n === cur ? ' on' : ''}" data-n="${n}">${bust(n, w >= 0 ? TEAMC[w] : null)}<b>${n}</b>${w >= 0 && n !== cur ? `<em style="--c:${TEAMC[w].c}">Team ${TEAMC[w].name}</em>` : ''}</button>`; }).join('')}</div>
+      <div class="pickActs"><button class="btn ghost" data-n="">Platz leeren</button><button class="btn ghost" data-x="1">Abbrechen</button></div></div>`;
+    document.body.appendChild(ov);
+    ov.addEventListener('click', e => { const b = e.target.closest('[data-n],[data-x]'); if (e.target === ov || (b && b.dataset.x)) { ov.remove(); return; } if (b) { ov.remove(); Snd.pling(); assign(i, k, b.dataset.n); } });
   }));
+  const clr = $('#clrTeams');
+  clr.addEventListener('click', () => {
+    if (!clr.classList.contains('arm')) { clr.classList.add('arm'); clr.textContent = 'Wirklich alle leeren?'; setTimeout(() => { if (clr.isConnected) { clr.classList.remove('arm'); clr.textContent = 'Alle Teams leeren'; } }, 3500); return; }
+    T.teams = T.teams.map(() => ['', '']); save(); Snd.whoosh(); renderLobby(false); sync();
+  });
   $('#toMenu').addEventListener('click', () => { Snd.pling(); renderMenu(); });
   hugo(pick(['Ihr schon wieder! Letztes Jahr bei „Schlag den Hugo“ habt ihr mich geschlagen. Heute hole ich mir meine Revanche! Scannt den Code und sucht euch eure Figur aus.', 'Willkommen zu meiner Revanche! Scannt den Code und sucht euch eure Figur aus. Diesmal gewinne ich. Hehe.', 'Ein ganzes Jahr habe ich auf diesen Abend gewartet! Scannt den Code und sucht euch eure Figur aus.']), 7000);
   sync();
@@ -2529,7 +2562,7 @@ function renderMenu(quiet) {
       : `<button class="card gcard gcover" data-rv="${i}" aria-label="Buddy-Box ${i + 1} aufdecken">${COVER_SVG}<b>?</b><small>Aufdecken</small></button>`}
       <button class="gtog" data-tog="${i}">${on ? 'verdecken' : 'aufdecken'}</button></div>`; }).join('')}</div>
     <div class="wins">${realTeams().map(i => `<div class="wteam" style="--t:${TEAMC[i].t}">${tchars(i).map(ch => bust(ch, TEAMC[i])).join('')}<b>${teamPhones(i) ? '✓' : '–'}</b></div>`).join('')}</div>
-    <div class="menuActs"><button class="btn ghost" id="toLobby">Teams ändern</button></div>
+    <div class="menuActs"><button class="btn ghost" id="toLobby">Teams ändern</button><button class="btn ghost" id="clrMenu">Teams löschen &amp; neu zuordnen</button></div>
   </section>`;
   menuFlip = null;
   $('#menuH').addEventListener('click', () => { const now = Date.now(); secClicks = secClicks.filter(t => now - t < 2500); secClicks.push(now); if (secClicks.length >= 5) { secClicks = []; toggleSecret(); } });
@@ -2538,6 +2571,11 @@ function renderMenu(quiet) {
   document.querySelectorAll('[data-rv]').forEach(b => b.addEventListener('click', () => flipTo(+b.dataset.rv, true)));
   document.querySelectorAll('[data-tog]').forEach(b => b.addEventListener('click', () => flipTo(+b.dataset.tog, !REVEAL[GAMES[+b.dataset.tog].id])));
   $('#toLobby').addEventListener('click', () => renderLobby(true));
+  const cm = $('#clrMenu');
+  cm.addEventListener('click', () => {
+    if (!cm.classList.contains('arm')) { cm.classList.add('arm'); cm.textContent = 'Wirklich alle Teams löschen?'; setTimeout(() => { if (cm.isConnected) { cm.classList.remove('arm'); cm.innerHTML = 'Teams löschen &amp; neu zuordnen'; } }, 3500); return; }
+    T.teams = T.teams.map(() => ['', '']); save(); Snd.whoosh(); renderLobby(true);
+  });
   if (!quiet) hugo(pick(['Welches Spiel wird es diesmal? Das Gewinnerpaar geht in die Buddy-Box. Ich hoffe, ihr verliert alle!', 'Versucht ruhig, mich zu schlagen! Das Gewinnerpaar geht in die Buddy-Box.', 'Nächstes Spiel, nächste Chance für mich! Das Gewinnerpaar geht in die Buddy-Box.']), 5500);
   sync();
 }
@@ -6895,9 +6933,11 @@ function SpCabinet(canvas, tc, opt) {
     fx.pops = fx.pops.filter(o => (o.t += dt) < 1.3);
     for (const o of fx.pops) {
       const p = o.t / 1.3, sc = p < .12 ? .6 + p / .12 * .5 : p < .22 ? 1.1 - (p - .12) : 1;
-      c.save(); c.globalAlpha = p < .75 ? 1 : 1 - (p - .75) / .25; c.translate(o.x, o.y - p * 34); c.scale(sc, sc);
+      c.save(); c.globalAlpha = p < .75 ? 1 : 1 - (p - .75) / .25;
       c.font = `700 ${o.cls === 'big' ? 22 : 15}px Fredoka, sans-serif`; c.textAlign = 'center'; c.textBaseline = 'middle';
-      c.lineWidth = 4; c.strokeStyle = SP_INK; c.strokeText(o.txt, 0, 0);
+      const hw = c.measureText(o.txt).width / 2 + 8, px = Math.max(-V.mx + hw + 2, Math.min(G.W + V.mx - hw - 2, o.x));
+      c.translate(px, o.y - p * 34); c.scale(sc, sc);
+      { const tw = c.measureText(o.txt).width, fh = o.cls === 'big' ? 22 : 15; c.beginPath(); c.roundRect(-tw / 2 - 6, -fh * .62 - 1, tw + 12, fh * 1.24 + 2, fh * .6); c.fillStyle = 'rgba(29,18,32,.88)'; c.fill(); }
       c.fillStyle = o.cls === 'bad' ? '#ff8a8a' : o.cls === 'big' || o.cls === 'pts' ? '#ffd36b' : o.cls === 'cool' ? '#9fe8ff' : '#fff'; c.fillText(o.txt, 0, 0);
       c.restore();
     }
@@ -9136,7 +9176,7 @@ function TierSchieberei() {
   }
   function renderSide() {
     const dg = TS.passes > 1 ? `Durchgang ${g.pass || 1} · ` : '';
-    const r = document.getElementById('tsRound'); if (r) r.textContent = g.phase === 'half' ? 'Halbzeit' : g.phase === 'shop' ? `${dg}Kartenwahl nach Runde ${g.round}` : `${dg}Runde ${Math.max(1, g.round)} / ${TS.rounds}${qBusy && g.phase === 'play' ? ' · ⏸ Pause' : ''}`;
+    const r = document.getElementById('tsRound'); if (r) r.textContent = g.phase === 'half' ? 'Halbzeit' : g.phase === 'shop' ? `${dg}Kartenwahl nach Runde ${g.round}` : `${dg}Runde ${Math.min(TS.rounds, Math.max(1, g.round))} / ${TS.rounds}${qBusy && g.phase === 'play' ? ' · ⏸ Pause' : ''}`;
     g.teams.forEach(t => {
       const s = g.T[t]; if (!s) return;
       const el = document.getElementById('tsInfo' + t);
